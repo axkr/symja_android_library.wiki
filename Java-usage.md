@@ -19,7 +19,8 @@ public class Example {
 ```
 The method `toJavaForm` converts an expression to the internal Java form.
 
-**Note**: single character identifiers are case sensitive (the "D()" function input must be written as upper case character)
+**Note**: single character identifiers are case sensitive (the `D` function identifier must be written as upper case character)
+
 ```
 			String javaForm = util.toJavaForm("D(sin(x)*cos(x),x)");
 ```
@@ -64,19 +65,28 @@ The following line will print: `2*Cos(x)^2-Sin(x)^2`
 			System.out.println("Out[4]: " + result.toString());
 ```
 
-			// evaluate an Integrate[] expression
+Evaluate an `Integrate()` expression.
+
 ```
 			result = util.eval("integrate(sin(x)^5,x)");
-			// print: 2/3*Cos(x)^3-1/5*Cos(x)^5-Cos(x)
+```
+
+The following line will print: `2/3*Cos(x)^3-1/5*Cos(x)^5-Cos(x)`
+
+```
 			System.out.println("Out[5]: " + result.toString());
 ```
 
-			// set the value of a variable "a" to 10
-			// Note: in server mode the variable name must have a preceding '$'
-			// character
+Set the value of a variable `a` to 10.
+**Note**: in server mode ( `org.matheclipse.core.basic.Config.SERVER_MODE = true;` ) the variable name must have a preceding `$` character.
+
 ```
 			result = util.eval("a=10");
-			// print: 10
+```
+
+Print `10`.
+
+```
 			System.out.println("Out[6]: " + result.toString());
 ```
 
@@ -84,17 +94,26 @@ Do a calculation with variable `a`:
 
 ```
 			result = util.eval("a*3+b");
-			// print: 30+b
+```
+
+Print: `30+b`
+
+```
 			System.out.println("Out[7]: " + result.toString());
 ```
-Do a calculation in "_numeric mod_e" with the `N()` function.
+
+Do a calculation in "_numeric mode_" with the `N()` function.
 
 **Note**: single character identifiers are case sensistive (the `N` function identifier must be written as upper case
 character)
 
 ```
 			result = util.eval("N(sinh(5))");
-			// print: 74.20321057778875
+```
+
+Print: 74.20321057778875
+
+```
 			System.out.println("Out[8]: " + result.toString());
 ```
 
@@ -107,7 +126,7 @@ Define a function with a recursive factorial function definition.
 			result = util.eval("fac(10)");
 ```
 
-print: 3628800
+Print: `3628800`.
 
 ```
 			System.out.println("Out[9]: " + result.toString());
