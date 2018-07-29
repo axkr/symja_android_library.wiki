@@ -1,0 +1,3 @@
+### Translate rewriting rules
+
+The [Rule preprocessor.java](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/tools/src/main/java/org/matheclipse/core/preprocessor/RulePreprocessor.java) can be used to translate files from the [/rules folder](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/rules) into Java interfaces in the package [org.matheclipse.core.reflection.system.rules](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/reflection/system/rules)
