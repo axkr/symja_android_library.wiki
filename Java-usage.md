@@ -136,10 +136,13 @@ Print: `3628800`.
 			System.out.println("Out[9]: " + result.toString());
 
 		} catch (SyntaxError e) {
-			// catch Symja parser errors here
+```
+
+You can catch Symja parser errors with the `SyntaxError` exception here:
+
+```
 			System.out.println(e.getMessage());
-		} catch (MathException me) {
-			// catch Symja math errors here
+		} catch (MathException me) { 
 			System.out.println(me.getMessage());
 		} catch (final Exception ex) {
 			System.out.println(ex.getMessage());
