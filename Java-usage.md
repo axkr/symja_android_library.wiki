@@ -18,6 +18,7 @@ public class Example {
 		try {
 			ExprEvaluator util = new ExprEvaluator(false, 100);
 ```
+
 The method `toJavaForm` converts an expression to the internal Java form.
 
 **Note**: single character identifiers are case sensitive (the `D` function identifier must be written as upper case character)
@@ -79,6 +80,7 @@ The following line will print: `2/3*Cos(x)^3-1/5*Cos(x)^5-Cos(x)`
 ```
 
 Set the value of a variable `a` to 10.
+
 **Note**: in server mode ( `org.matheclipse.core.basic.Config.SERVER_MODE = true;` ) the variable name must have a preceding `$` character.
 
 ```
@@ -119,6 +121,7 @@ Print: 74.20321057778875
 ```
 
 Define a function with a recursive factorial function definition.
+
 **Note**: `fac(0)` is the stop condition for the recursion.
 
 ```
