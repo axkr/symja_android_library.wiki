@@ -18,3 +18,4 @@ unzip the download in a separate folder and modify the symja.bat file to use you
 
 * [[Java-usage]] - annotated example how to use Symja from Java
 * [[JShell usage]] - how to use Symja with jshell
+* [[Class-hierarchy]] - the main class hierarchy of the Symja expression objects
