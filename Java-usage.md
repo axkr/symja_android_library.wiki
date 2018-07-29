@@ -114,7 +114,7 @@ character)
 			result = util.eval("N(sinh(5))");
 ```
 
-Print: 74.20321057778875
+Print: `74.20321057778875`
 
 ```
 			System.out.println("Out[8]: " + result.toString());
