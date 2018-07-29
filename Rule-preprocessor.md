@@ -21,6 +21,7 @@ For example for the Cos function the rules can be added like this:
 		@Override
 		public void setUp(final ISymbol newSymbol) {
 			newSymbol.setAttributes(ISymbol.LISTABLE | ISymbol.NUMERICFUNCTION);
+			// call AbstractFunctionEvaluator#setUp() to initialize rules
 			super.setUp(newSymbol);
 		}
       }
