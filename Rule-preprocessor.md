@@ -5,12 +5,23 @@ The [RulePreprocessor.java](https://github.com/axkr/symja_android_library/blob/m
 For example for the Cos function the rules can be added like this:
 
 ```
+...
       import org.matheclipse.core.reflection.system.rules.CosRules;
- 
+...
 
       private final static class Cos extends ... implements ..., CosRules  {
+...
 
+...
+		@Override
+		public IAST getRuleAST() {
+			return RULES;
+		}
 
-
+		@Override
+		public void setUp(final ISymbol newSymbol) {
+			newSymbol.setAttributes(ISymbol.LISTABLE | ISymbol.NUMERICFUNCTION);
+			super.setUp(newSymbol);
+		}
       }
 ```
