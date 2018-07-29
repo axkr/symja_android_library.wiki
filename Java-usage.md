@@ -1,6 +1,6 @@
 ### How to use Symja as a Java library
 
-Here is an annotated [Example](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/tools/src/main/java/org/matheclipse/core/examples/Example.java):
+Here is an annotated Java usage [Example](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/tools/src/main/java/org/matheclipse/core/examples/Example.java):
 
 ```
 package org.matheclipse.core.examples;
