@@ -13,3 +13,6 @@ unzip the download in a separate folder and modify the symja.bat file to use you
 ```
 "C:\Program Files\Java\jdk1.8.0_25\bin\java" -classpath "lib/*" org.matheclipse.core.eval.Console 
 ```
+
+### Development
+* [[JShell usage]] -- how to use Symja with jshell
