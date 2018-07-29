@@ -54,7 +54,7 @@ will be converted into the Symja Java source code
 
 **Note:** the `);` characters behind the closing `// $$` tag will be appended to the generated source code.
 
-After running the `ExprPreprocessor` you can use the Eclipse menu "Copy qualified name" for the file which you would like to convert. Input the qualified Java file name for converting text to upper case strings
+After running the `ExprPreprocessor` you can use the Eclipse menu "Copy qualified name" for the file which you would like to convert. Input the qualified Java file name for converting the expressions into Java source and refresh the file.
 
 ```
 ▶ /java_codegen/src/main/java/org/matheclipse/core/reflection/system/TrigToExp.java
