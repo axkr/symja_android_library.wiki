@@ -1,4 +1,7 @@
 
+From [the Rubi website](https://rulebasedintegration.org/):
+> Rubi is an extensive system of symbolic integration rules that can be systematically applied to determine the antiderivative of a wide variety of mathematical expressions. Organized as a decision tree based on the form of the integrand, the 6600+ rules Rubi uses can be viewed in human-readable form or downloaded in machine-readable form.
+
 The Rubi converter programs are maintained in this project: [github.com/axkr/Rubi-1](https://github.com/axkr/Rubi-1).
 
 The converter include 2 Java programs which generate Java files for the Symja package `org.matheclipse.core.integrate.rubi`
