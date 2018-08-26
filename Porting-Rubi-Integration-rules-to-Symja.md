@@ -15,11 +15,11 @@ The generated rules for the package `org.matheclipse.core.integrate.rubi` are lo
 
 **Notes:**
 * in the file `RubiRules4.16.0_FullLHS.m` the line number in which a rule appears corresponds to the Rubi rule number.
-* the priority in which the ruleis used corresponds to the Rubi rule number.
+* the priority in which a rule is used in the pattern-matching corresponds to the Rubi rule number.
 
 The JUnit Rubi tests suite include the following files (not working completly at the moment):
   * [AlgebraicFunctions](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/core/rubi/AlgebraicFunctions.java)  
-  * [Exponentials](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/core/rubi/Exponentials.java) (Tests 195 - failures 0)
+  * [Exponentials](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/core/rubi/Exponentials.java)  
   * [HyperbolicFunctions](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/core/rubi/HyperbolicFunctions.java) 
   * [IndependentTestSuites](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/core/rubi/IndependentTestSuites.java)  
   * [InverseHyperbolicFunctions](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/core/rubi/InverseHyperbolicFunctions.java) 
