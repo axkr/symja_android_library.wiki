@@ -4,7 +4,7 @@ From [the Rubi website](https://rulebasedintegration.org/):
 
 The Symja project has ported these Rubi rules into an internal Java based structure. This wiki page describes how to create these Java rules.
 
-The Java converter programs are maintained in this project: [github.com/axkr/Rubi-1](https://github.com/axkr/Rubi-1).
+The Java converter programs are maintained in the tools package: [org.matheclipse.core.rubi](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/tools/src/main/java/org/matheclipse/core/rubi).
 
 The converter include 2 programs which generate Java files for the Symja package `org.matheclipse.core.integrate.rubi`
 * the converter `ConvertRubi.java` for converting the Rubi integration rules `/Rubi/RubiRules4.16.0_FullLHS.m` into Java source codes  `IntRuleXXX` (`XXX `counter for generated source files).
