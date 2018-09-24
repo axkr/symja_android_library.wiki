@@ -26,4 +26,40 @@ The JUnit Rubi tests suite include the following files (not working completly at
   * [InverseTrigFunctions](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/core/rubi/InverseTrigFunctions.java) 
   * [Logarithms](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/core/rubi/Logarithms.java) 
   * [SpecialFunctions](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/core/rubi/SpecialFunctions.java)  
-  * [TrigFunctions](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/core/rubi/TrigFunctions.java)  
+  * [TrigFunctions](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/core/rubi/TrigFunctions.java)
+
+## Rule-preparation and JUnit creation from within Mathematica
+
+The full-form of all Rubi rules is directly created from the within Mathematica's internal `DownValues` to ensure that they are in the correct order and that we are working with the exact same syntax, that Mathematica sees. We store the rules on separate lines in the form `rhs := lhs`, where `rhs` is the `FullForm` of the right-hand-side of the rule and `lhs` is the left-hand-side in `InputForm`. We do this to be absolutely sure that SymJa gets the correct pattern in `lhs`. If any problems appear, we could use `FullForm` for the `rhs` as well, but this would substentially increase the file-size.
+
+The conversion consists of the following steps
+
+1. Load Rubi with the complete set of rules and with `$LoadShowSteps = False`
+2. Define helper functions that return strings in `FullForm` and `InputForm` without evaluating and make a function to replace symbols from the private context with their normal names: ``Rubi`Private`symbol` -> `symbol`
+3. Convert all `Int` downvalues to strings and export them as one big file
+
+```mma
+$LoadShowSteps = False;
+<< Rubi`
+
+$dv = DownValues[Int];
+
+fullFormString[Hold[expr_]] := ToString[Unevaluated[FullForm[expr]]];
+inputFormString[Hold[expr_]] := ToString[Unevaluated[expr], InputForm];
+replaceContext[Hold[expr_]] :=  Hold[expr] /. s_Symbol /; Context[s] === "Rubi`Private`" :> 
+   With[{ss = Symbol[SymbolName[s]]}, ss /; True]
+
+convert[Verbatim[HoldPattern][lhs_] :> rhs_] := With[{
+    l = replaceContext[Hold[lhs]],
+    r = replaceContext[Hold[rhs]]
+    },
+   convert[fullFormString[l], inputFormString[r]]
+   ];
+convert[lstr_String, rstr_String] := StringTemplate["`lhs` := `rhs`"]@Association[
+   "lhs" -> lstr,
+   "rhs" -> rstr
+   ]
+
+Export["~/tmp/RubiRules.txt", StringRiffle[convert /@ $dv, "\n"]];
+```
+
