@@ -32,7 +32,7 @@ For example `f(x,y,g(Pi,v,h(w,3)))` is represented by the nested `IAST` tree str
 Here is a hierarchy overview of the classes, which implement the internal math expression representation: 
 
 ```
-java.lang.Object
+org.matheclipse.core.interfaces.IExpr
    |--- org.matheclipse.core.expression.AbstractAST
    |       |--- org.matheclipse.core.expression.AST0
    |       |       |--- org.matheclipse.core.expression.AST1
