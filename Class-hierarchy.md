@@ -8,7 +8,7 @@
 All atomic math objects like integer numbers (IntegerSym), fractional numbers (FractionSym), 
 complex numbers (ComplexSym), numerical numbers (Num, ComplexNum, ApfloatNum, ApcomplexNum), 
 patterns (Pattern), strings (StringX) or symbols (Symbol) are derived from the abstract class 
-`org.matheclipse.core.expression.ExprImpl`.
+`org.matheclipse.core.interfaces.IExpr`.
 
 The Symja parser maps the source code of math functions (like Sin(x), a+b+c, PrimeQ(17),...) 
 in a tree form called [Abstract Syntax Tree](https://en.wikipedia.org/wiki/Abstract_syntax_tree). These functions are represented as AST objects 
