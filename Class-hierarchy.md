@@ -33,47 +33,33 @@ Here is a hierarchy overview of the classes, which implement the internal math e
 
 ```
 java.lang.Object
-   |--- java.util.AbstractCollection
-   |       |--- java.util.AbstractList
-   |               |--- org.matheclipse.core.expression.HMArrayList
-   |                       |--- org.matheclipse.core.expression.AST - abstract syntax tree
-   |                                           implements IAST, List, IExpr
-   |
-   |--- org.matheclipse.core.expression.ExprImpl 
-           |           implements IExpr
-           |
-           |--- org.matheclipse.core.expression.ApcomplexNum 
-           |                   implements IComplexNum, INumber, IExpr
-           |
-           |--- org.matheclipse.core.expression.ApfloatNum 
-           |                   implements INum, ISignedNumber, INumber, IExpr
-           |
-           |--- org.matheclipse.core.expression.ComplexNum 
-           |                   implements IComplexNum, INumber, IExpr
-           |
-           |--- org.matheclipse.core.expression.ComplexSym - exact complex number
-           |                   implements IComplex, IBigNumber, INumber, IExpr
-           |
-           |--- org.matheclipse.core.expression.FractionSym - exact fraction number
-           |                   implements IFraction, IRational, ISignedNumber, IBigNumber, INumber, IExpr
-           |
-           |--- org.matheclipse.core.expression.IntegerSym - exact integer number 
-           |                   implements IInteger, IRational, ISignedNumber, IBigNumber, INumber, IExpr
-           |
-           |--- org.matheclipse.core.expression.Num 
-           |                   implements INum, ISignedNumber, INumber, IExpr
-           |
-           |--- org.matheclipse.core.expression.Pattern 
-           |                   implements IPattern, IPatternObject, IExpr
-           |
-           |--- org.matheclipse.core.expression.PatternSequence 
-           |                   implements IPatternSequence, IPatternObject, IExpr
-           |
-           |--- org.matheclipse.core.expression.StringX 
-           |                   implements IStringX, IExpr
-           |
-           |--- org.matheclipse.core.expression.Symbol - represents variables, function names or constants
-                               implements ISymbol, IExpr
+   |--- org.matheclipse.core.expression.AbstractAST
+   |       |--- org.matheclipse.core.expression.AST0
+   |       |       |--- org.matheclipse.core.expression.AST1
+   |       |               |--- org.matheclipse.core.expression.AST2
+   |       |                       |--- org.matheclipse.core.expression.AST3
+   |       |--- org.matheclipse.core.expression.ASTRealMatrix
+   |       |--- org.matheclipse.core.expression.ASTRealVector
+   |       |--- org.matheclipse.core.expression.HMArrayList
+   |       |       |--- org.matheclipse.core.expression.AST
+   |       |--- org.matheclipse.core.expression.NILPointer
+   |--- org.matheclipse.core.expression.AbstractFractionSym
+   |       |--- org.matheclipse.core.expression.BigFractionSym
+   |       |--- org.matheclipse.core.expression.FractionSym
+   |--- org.matheclipse.core.expression.AbstractIntegerSym
+   |       |--- org.matheclipse.core.expression.BigIntegerSym
+   |       |--- org.matheclipse.core.expression.IntegerSym
+   |--- org.matheclipse.core.expression.ApcomplexNum
+   |--- org.matheclipse.core.expression.ApfloatNum
+   |--- org.matheclipse.core.expression.Blank
+   |       |--- org.matheclipse.core.expression.Pattern
+   |--- org.matheclipse.core.expression.ComplexNum
+   |--- org.matheclipse.core.expression.ComplexSym
+   |--- org.matheclipse.core.expression.Num
+   |--- org.matheclipse.core.expression.PatternSequence
+   |--- org.matheclipse.core.expression.StringX
+   |--- org.matheclipse.core.expression.Symbol
+           |--- org.matheclipse.core.expression.BuiltInSymbol
 ```
 
 ## Creating Symja ASTs
