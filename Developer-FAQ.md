@@ -29,7 +29,7 @@ contain the buit-in functions implementation
 * it's implemented in package [org.matheclipse.core.patternmatching](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/patternmatching)
 * the "Rubi Integration" rules are implemented with structural pattern-matching. See:[Porting Rubi Integration rules to Symja](https://github.com/axkr/symja_android_library/wiki/Porting-Rubi-Integration-rules-to-Symja)
 
-** Where are the main JUnit tests located?
+## Where are the main JUnit tests located?
 
 * the class [CompleteTestSuite](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/core/system/CompleteTestSuite.java) starts the main JUnit test cases
 * in class [LowercaseTestCase](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/core/system/LowercaseTestCase.java) you can find an example for almost all built-in functions.
