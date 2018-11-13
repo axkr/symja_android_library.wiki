@@ -1,9 +1,9 @@
-[Symja Web](http://matheclipse.org/)
 
   * [Home](./Home)
   * Console Apps
     * [MMA Console](./MMA-console-usage)
     * [Console](./Console-usage)
+  * [Symja Online Web GUI](http://matheclipse.org/)
   * [Developer FAQ](./Developer-FAQ)
   * [Maven](./Maven-usage)
   * [JShell](./JShell-usage)
