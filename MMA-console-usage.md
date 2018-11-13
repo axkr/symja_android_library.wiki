@@ -1,5 +1,3 @@
-## MMA Console
-
 ### Installation
 
 Make sure the Oracle Java 8 development kit (JDK8) is installed. At a terminal you can type "java -version" to see if it is installed. 
