@@ -1,3 +1,5 @@
+Symja can be used as computer algebra system  in a [REPL](https://en.wikipedia.org/wiki/Read%E2%80%93eval%E2%80%93print_loop) 
+
 ### Installation
 
 Make sure the Oracle Java 8 development kit (JDK8) is installed. At a terminal you can type `java -version` to see if it is installed. 
