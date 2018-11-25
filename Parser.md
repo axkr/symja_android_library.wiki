@@ -1,7 +1,7 @@
 Symja maintains two parsers:
 
 * org.matheclipse.core.parser.ExprParser - which transforms  parsed math expressions directly into the `IExpr` [[Class-hierarchy]]
-* org.matheclipse.parser.client.Parser - a client side parser (package org.matheclipse.parser.client) which can be used for example in a GWT environment
+* org.matheclipse.parser.client.Parser - a client side parser (package `org.matheclipse.parser.client`) which can be used for example for RPC calls or in a [Google GWT](http://www.gwtproject.org/) environment
 
 ### ExprParser (package org.matheclipse.core.parser)
 
@@ -66,3 +66,13 @@ This snippet creates a Mathematica syntax parser and returns an `ASTNode` instan
 
 
 The JUnit test classes can be found in the file [RelaxedParserTestCase.java](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/parser/test/RelaxedParserTestCase.java).
+
+If necessary an `ASTNode` can be transformed to an `IExpr` with the [AST2Expr](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/convert/AST2Expr.java) class.
+
+
+```
+...		
+		ASTNode node = .....
+		IExpr expr = new AST2Expr(EvalEngine.get()).convert(node); 
+...
+```
