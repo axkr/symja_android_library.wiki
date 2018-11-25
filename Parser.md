@@ -1,0 +1,68 @@
+Symja maintains two parsers:
+
+* org.matheclipse.core.parser.ExprParser - which transforms  parsed math expressions directly into the `IExpr` [[Class-hierarchy]]
+* org.matheclipse.parser.client.Parser - a client side parser (package org.matheclipse.parser.client) which can be used for example in a GWT environment
+
+### ExprParser (package org.matheclipse.core.parser)
+
+The following snippet creates the common Symja syntax parser and returns an `IExpr` [[Class-hierarchy]]
+
+```
+...
+		final ExprParser parser = new ExprParser(EvalEngine.get(), ExprParserFactory.RELAXED_STYLE_FACTORY, true);
+		IExpr expression = parser.parse("string-expression");
+...
+```
+
+This snippet creates a Mathematica syntax parser and returns an `IExpr` [[Class-hierarchy]]
+
+```
+...
+	static {
+		Config.PARSER_USE_LOWERCASE_SYMBOLS = true;
+	}
+...
+
+...
+		final ExprParser parser = new ExprParser(EvalEngine.get(), ExprParserFactory.MMA_STYLE_FACTORY, false);
+		IExpr expression = parser.parse("string-expression");
+...
+```
+
+### Parser (package org.matheclipse.parser.client)
+
+This parser doesn't depend on an `EvalEngine` instance and can be used in clients to avoid the dependency to the complete Symja libraries by using only the package `org.matheclipse.parser.client`. 
+The parser transforms a string into instances of the [ASTNode](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/parser/client/ast/ASTNode.java) base class.
+
+The following snippet creates the common Symja syntax parser and returns an `ASTNode` instance:
+
+
+```
+...
+		try {
+			Parser p = new Parser(ASTNodeFactory.RELAXED_STYLE_FACTORY, false);
+			ASTNode obj = p.parse("stringExpression");
+		} catch (Exception e) {
+			// handle syntax errors here 
+		}
+...
+```
+
+The JUnit test classes can be found in the file [ParserTestCase.java](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/parser/test/ParserTestCase.java).
+
+
+This snippet creates a Mathematica syntax parser and returns an `ASTNode` instance:
+
+```
+...		
+		try {
+			Parser p = new Parser(ASTNodeFactory.MMA_STYLE_FACTORY, true);
+			ASTNode obj = p.parse("stringExpression");
+		} catch (Exception e) {
+			// handle syntax errors here 
+		}
+...
+```
+
+
+The JUnit test classes can be found in the file [RelaxedParserTestCase.java](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/parser/test/RelaxedParserTestCase.java).

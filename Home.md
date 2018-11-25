@@ -31,5 +31,6 @@ Features of the Symja language:
 * [[Developer-FAQ]]  
 * [[Java-usage]] - annotated example how to use Symja from Java
 * [[JShell usage]] - how to use Symja with jshell
+* [[Parser]] - 2 types of parsers are available
 * [[Class-hierarchy]] - the main class hierarchy of the Symja expression objects
 * [[Rule-preprocessor]] - the main class hierarchy of the Symja expression objects
