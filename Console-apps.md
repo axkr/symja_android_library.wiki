@@ -1,6 +1,6 @@
 Symja can be used as computer algebra system in a [REPL](https://en.wikipedia.org/wiki/Read%E2%80%93eval%E2%80%93print_loop) 
 
-![REPL image](img/repl.png | height=100px )
+![REPL image](img/repl.png)
 
 ### Usage
 
