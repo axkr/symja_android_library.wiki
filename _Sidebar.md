@@ -1,6 +1,6 @@
 
   * [Home](./Home)
-  * Console Apps
+  * [Console Apps](./Console-apps)
     * [MMA Console](./MMA-console-usage)
     * [Console](./Console-usage)
   * [Symja Online Web GUI](http://matheclipse.org/)
