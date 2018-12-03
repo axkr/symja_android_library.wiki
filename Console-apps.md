@@ -19,7 +19,7 @@ Once we have an AST we’ll be able to evaluate the expression to produce a result
 
 The built-in symbols and functions defined by Symja are implemented in the [BuiltInSymbol class](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/expression/BuiltInSymbol.java) with their name and corresponding function attributes. The built-in functions are implemented in the package [org.matheclipse.core.builtin](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/builtin)
 
-These functions will take an `IAST` parameter containing the original list (function name and arguments), evaluate it and return an `IExpr` as result.  
+These functions will take an `IAST` parameter containing the original list (function name and arguments), evaluate it and return an `IExpr` as result. If the `IAST` parameter couldn't be evaluated the the function returns the special static object `NIL` from the [F.class](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/expression/F.java).
 
 In the `PRINT` phase the result from the `EVAL` phase will be transformed back to an output string with the [OutputFormFactory class](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/form/output/OutputFormFactory.java). This string will then be printed on screen for the user and a new math expression input can be typed into the screen's input line.
 
