@@ -15,15 +15,13 @@ The first functional block, the `READ` phase, reads some text containing code an
  
 The Scanner separates the input text in tokens (the building "text blocks" of the program) and then the [Parser](./Parser) takes this series of tokens and produces an [Abstract Syntax Tree (AST)](./Class-hierarchy), a hierarchical representation of the source code.
 
-Once we have an AST we’ll be able to evaluate the expression to produce a result that we’ll then print on screen for the user.
-
-The `EVAL` phase will be more complex than what we’ve seen until now, the [EvalEngine#eval()](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/eval/EvalEngine.java) method will recursively evaluate the AST and return the resulting evaluated symbolic expression.
+Once we have an AST we’ll be able to evaluate the expression to produce a result in the `EVAL` phase. This phase will be more complex than what we’ve seen until now, the [EvalEngine#eval()](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/eval/EvalEngine.java) method will recursively evaluate the AST and return the resulting evaluated symbolic expression.
 
 The built-in symbols and functions defined by Symja are implemented in the [BuiltInSymbol class](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/expression/BuiltInSymbol.java) with their name and corresponding function attributes. The built-in functions are implemented in the package [org.matheclipse.core.builtin](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/builtin)
 
 These functions will take an `IAST` parameter containing the original list (function name and arguments), evaluate it and return an `IExpr` as result.  
 
-In the `PRINT` phase the result from the `EVAL` phase will be transformed back to an output string with the [OutputFormFactory class](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/form/output/OutputFormFactory.java). This string will be printed in the console and a new math expression input can be typed into the REPL input line.
+In the `PRINT` phase the result from the `EVAL` phase will be transformed back to an output string with the [OutputFormFactory class](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/form/output/OutputFormFactory.java). This string will then be printed on screen for the user and a new math expression input can be typed into the screen's input line.
 
 There are some Symja functions which can create output strings in a special format like:
 
