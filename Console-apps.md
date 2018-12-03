@@ -4,5 +4,6 @@ Symja can be used as computer algebra system in a [REPL](https://en.wikipedia.or
 
 ### Usage
 
-* [[Console-usage]] - use Symja in a REPL
-* [[MMA-console-usage]] - use Symja in a REPL with functions calls similar to Mathematica
+* [[MMA-console-usage]] - use Symja with functions calls similar to Mathematica
+* [[Console-usage]] - use Symja with [this functions](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/doc/functions)
+ 
