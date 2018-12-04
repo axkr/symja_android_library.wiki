@@ -11,6 +11,6 @@
     * [Type Hierarchy](./Class-hierarchy)
     * [Parser](./Parser) 
     * [Add new function](./Functions-preprocessor)
+    * [Rule preprocessor](./Rule-preprocessor)
   * [Porting Rubi](./Porting-Rubi-Integration-rules-to-Symja)
-  * [Java Rule preprocessor](./Rule-preprocessor)
    
