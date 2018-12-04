@@ -10,7 +10,7 @@
   * [Java library](./Java-usage)
     * [Type Hierarchy](./Class-hierarchy)
     * [Parser](./Parser) 
-    * [Add new function](./Functions-preprocessor.md)
+    * [Add new function](./Functions-preprocessor)
   * [Porting Rubi](./Porting-Rubi-Integration-rules-to-Symja)
   * [Java Rule preprocessor](./Rule-preprocessor)
    
