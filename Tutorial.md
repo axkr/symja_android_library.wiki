@@ -150,7 +150,7 @@ The following sections are introductions to the basic principles of the language
 A few examples and functions are presented. Only their most common usages are listed; 
 for a full description of their possible arguments, options, etc., see their entry in the "function reference" of built-in symbols.
 
-* [Symbols and assignments](symbols-and-assignments.md)
+* [Symbols and assignments](symbols-and-assignments)
 * [Comparisons and Boolean logic](comparisons-and-boolean-logic.md)
 * [Strings](strings.md)
 * [Lists](lists.md)
