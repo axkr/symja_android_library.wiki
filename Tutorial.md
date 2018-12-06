@@ -1,7 +1,8 @@
 - [Basic calculations](#basic-calculations) 
-- [Tutorial](#tutorial)
-- [Reference of built-in symbols](#reference-of-built-in-symbols)
- 
+- [Tutorial](#tutorial) 
+
+**Note:** this  tutorial describes the Symja language input mode not the MMA input mode.
+
 ## Basic calculations
 
 Symja can be used to calculate basic stuff:
@@ -53,11 +54,11 @@ In general an identifier is a user-defined or built-in name for a variable, func
 Only the identifiers which consists of only one character are case sensitive. 
 For all other identifiers the input parser doesn't distinguish between lower and upper case characters.
 
-For example: the upper-case identifiers [D](functions/D.md), [E](functions/E.md), [I](functions/I.md), [N](functions/N.md), 
+For example: the upper-case identifiers [D](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/D.md), [E](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/E.md), [I](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/I.md), [N](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/N.md), 
 are different from the identifiers `d, e, i, n`, whereas the 
-functions like [Factorial](functions/Factorial.md), [Integrate](functions/Integrate.md) can be entered as 
-`factorial(100)` or `integrate(sin(x),x)`. If you type `SIN(x)` or `sin(x)`, 
-Symja assumes you always mean the same built-in [Sin](functions/Sin.md) function.  
+functions like [Factorial](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/Factorial.md), [Integrate](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/Integrate.md) can be entered as 
+`factorial(100)` or `integrate(sin(x),x)`. 
+If you type `SIN(x)` or `sin(x)`, Symja assumes you always mean the same built-in [Sin](functions/Sin.md) function.  
 
 Symja provides many common mathematical functions and constants, e.g.:
 
