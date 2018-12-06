@@ -58,7 +58,7 @@ For example: the upper-case identifiers [D](https://github.com/axkr/symja_androi
 are different from the identifiers `d, e, i, n`, whereas the 
 functions like [Factorial](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/Factorial.md), [Integrate](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/Integrate.md) can be entered as 
 `factorial(100)` or `integrate(sin(x),x)`. 
-If you type `SIN(x)` or `sin(x)`, Symja assumes you always mean the same built-in [Sin](functions/Sin.md) function.  
+If you type `SIN(x)` or `sin(x)`, Symja assumes you always mean the same built-in [Sin](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/Sin.md) function.  
 
 Symja provides many common mathematical functions and constants, e.g.:
 
@@ -115,7 +115,7 @@ Division by zero is forbidden:
 Other expressions involving Infinity are evaluated:
 
 ```
-Infinity + 2 Infinity
+Infinity + 2 * Infinity
 ```
 
 In contrast to combinatorial belief, 0^0 is undefined:
