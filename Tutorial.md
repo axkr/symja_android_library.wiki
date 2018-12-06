@@ -151,14 +151,14 @@ A few examples and functions are presented. Only their most common usages are li
 for a full description of their possible arguments, options, etc., see their entry in the "function reference" of built-in symbols.
 
 * [Symbols and assignments](symbols-and-assignments)
-* [Comparisons and Boolean logic](comparisons-and-boolean-logic.md)
-* [Strings](strings.md)
-* [Lists](lists.md)
-* [The structure of things](the-structure-of-things.md)
-* [Functions and patterns](functions-and-patterns.md)
-* [Control statements](control-statements.md)
-* [Scoping](scoping.md)
-* [Expression types](expression-types.md) 
+* [Comparisons and Boolean logic](comparisons-and-boolean-logic)
+* [Strings](strings)
+* [Lists](lists)
+* [The structure of things](the-structure-of-thingsmd)
+* [Functions and patterns](functions-and-patterns)
+* [Control statements](control-statements)
+* [Scoping](scoping)
+* [Expression types](expression-types) 
  
 
 
