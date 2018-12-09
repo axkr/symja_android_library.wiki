@@ -13,6 +13,7 @@
      * [Functions and patterns](./functions-and-patterns)
      * [Control statements](./control-statements)
      * [Scoping](./scoping)
+     * [WXF Format](./wxf-format)
      * [Expression types](./expression-types) 
   * [Developer FAQ](./Developer-FAQ) 
   * [Maven](./Maven-usage)
