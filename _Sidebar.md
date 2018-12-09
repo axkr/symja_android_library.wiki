@@ -14,6 +14,7 @@
      * [Control statements](./control-statements)
      * [Scoping](./scoping)
      * [WXF Format](./wxf-format)
+     * [Packages](./context)
      * [Expression types](./expression-types) 
   * [Developer FAQ](./Developer-FAQ) 
   * [Maven](./Maven-usage)
