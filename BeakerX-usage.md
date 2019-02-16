@@ -77,4 +77,9 @@ to file `Lib/site-packages/beakerx_magics/__init__.py`
 Lib/site-packages/beakerx_magics/symjamma_magic.py
 ```
 
+Run `beakerx install` to get the kernel installed in `share` folder:
+
+`[InstallKernelSpec] Installed kernelspec symjamma in C:\Users\dev\Anaconda3\share\jupyter\kernels\symjamma`
+
+
 * a Symja example in a [BeakerX Groovy notebook](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/beakerx/SymjaGroovy.ipynb)
