@@ -31,7 +31,9 @@ Lib/site-packages/beakerx/kernel/symjamma/logo-64x64.png
 
 ```
 Lib/site-packages/beakerx_magics/symjamma_magic.py
+```
 
+```
 from IPython import get_ipython
 from IPython.core.magic import (magics_class, cell_magic)
 from .kernel_magic import KernelMagics
@@ -69,7 +71,7 @@ Add line
 from .symjamma_magic import *
 ```
 
-to file `__init__.py`
+to file `Lib/site-packages/beakerx_magics/__init__.py`
 
 ```
 Lib/site-packages/beakerx_magics/symjamma_magic.py
