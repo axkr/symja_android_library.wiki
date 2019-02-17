@@ -1,6 +1,10 @@
  
-## BeakerX   kernel
-* a Symja MMA mode [BeakerX Kernel](http://beakerx.com ) can be found in the Maven artifact: [matheclipse-beakerx](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/matheclipse-beakerx)
+## BeakerX kernel
+
+A Symja MMA mode [BeakerX Kernel](http://beakerx.com) can be found in the Maven artifact:
+* [matheclipse-beakerx](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/matheclipse-beakerx)
+
+
 
 The mode for the output cell format can be set with some "meta command":
 
@@ -44,7 +48,6 @@ Lib/site-packages/beakerx/kernel/symjamma/lib/matheclipse-core-1.0.0-SNAPSHOT.ja
 Lib/site-packages/beakerx/kernel/symjamma/logo-32x32.png
 Lib/site-packages/beakerx/kernel/symjamma/logo-64x64.png
 ```
-
 
 ```
 Lib/site-packages/beakerx_magics/symjamma_magic.py
