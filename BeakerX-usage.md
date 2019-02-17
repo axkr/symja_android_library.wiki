@@ -6,7 +6,7 @@ A Symja MMA mode [BeakerX kernel](http://beakerx.com) can be found in the Maven 
 
 Auto-complete of a function name is triggered in a SymjaMMA input cell, after the `TAB` key was pressed (i.e. type `Int` and get a list of suggestions to complete the function name).
 
-The mode for the output cell format can be set with some "meta command":
+The mode for the output cell format can be set with these "meta command" in a SymjaMMA input cell:
 
 * `/tex` - the default output method for results. Creates a cell with mimetype `text/latex`
 * `/input` 
