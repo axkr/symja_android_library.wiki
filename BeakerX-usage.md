@@ -2,7 +2,7 @@
 ## BeakerX kernel
 
 A Symja MMA mode [BeakerX Kernel](http://beakerx.com) can be found in the Maven artifact:
-* [matheclipse-beakerx](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/matheclipse-beakerx) ([snapshot JARS](https://oss.sonatype.org/content/repositories/snapshots/org/matheclipse/)
+* [matheclipse-beakerx](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/matheclipse-beakerx)  - Maven: [snapshot JARS](https://oss.sonatype.org/content/repositories/snapshots/org/matheclipse/)
 
 The mode for the output cell format can be set with some "meta command":
 
