@@ -109,4 +109,4 @@ Start it with
 beakerx
 ```
 
-and then use the “New” menu to create a notebook in the `SymjaMMA` language of your choice.
+and then use the “New” menu to create a notebook in the `SymjaMMA` language.
