@@ -1,4 +1,5 @@
-
+ 
+## BeakerX   kernel
 * a Symja MMA mode [BeakerX Kernel](http://beakerx.com ) can be found in the Maven artifact: [matheclipse-beakerx](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/matheclipse-beakerx)
 
 The mode for the output cell format can be set with some "meta command":
@@ -97,5 +98,6 @@ Run `beakerx install` to get the kernel installed in `share` folder:
 
 `[InstallKernelSpec] Installed kernelspec symjamma in C:\Users\dev\Anaconda3\share\jupyter\kernels\symjamma`
 
+## Groovy example with Symja Java calls
 
 * a Symja example in a [BeakerX Groovy notebook](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/beakerx/SymjaGroovy.ipynb)
