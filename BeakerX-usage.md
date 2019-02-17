@@ -22,6 +22,8 @@ The mode for the output cell format can be set with these "meta command" in a Sy
 * `/timeouton` - evaluations are timed out after 60 seconds
 * `/timeoutoff` - evaluations aren't timed out
 
+The last answer can be reused in the next input cell with the global `$ans` variable
+
 Installed kernel files:
 
 ```
