@@ -1,6 +1,22 @@
 
 * a Symja MMA mode [BeakerX Kernel](http://beakerx.com ) can be found in the Maven artifact: [matheclipse-beakerx](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/matheclipse-beakerx)
 
+The mode for the output cell format can be set with some "meta command":
+
+* `/tex` - the default output method for results. Creates a cell with mimetype `text/latex`
+* `/input`- the default output method for results. Creates a cell with mimetype `text/latex`
+  * `f[x, y]` is printed as `f[x, y]`
+  * floating point numbers like `0.75*10^-13` are printed  as `7.50000*10^-14`
+* `/output`
+  * `f[x, y]` is printed as `f(x, y)`
+  * floating point numbers like `0.75*10^-13` are printed  as `7.500000000000001E-14`
+* `/traditional` 
+  * `f[x, y]` is printed as `f(x, y)`
+  * floating point numbers like `0.75*10^-13` are printed  as `7.50000*10^-14`
+* `/java` - generate source codes which can be used as input in the Java kernel
+
+
+
 Installed kernel files:
 
 ```
