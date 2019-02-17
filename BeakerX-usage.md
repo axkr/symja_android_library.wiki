@@ -100,3 +100,13 @@ Run `beakerx install` again, to get the kernel installed in the `share` folder:
 
 `[InstallKernelSpec] Installed kernelspec symjamma in C:\Users\dev\Anaconda3\share\jupyter\kernels\symjamma`
  
+
+## Running BeakerX
+
+Start it with 
+
+```
+beakerx
+```
+
+and then use the “New” menu to create a notebook in the `SymjaMMA` language of your choice.
