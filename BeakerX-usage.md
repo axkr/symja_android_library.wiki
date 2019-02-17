@@ -14,8 +14,8 @@ The mode for the output cell format can be set with some "meta command":
   * `f[x, y]` is printed as `f(x, y)`
   * floating point numbers like `0.75*10^-13` are printed  as `7.50000*10^-14`
 * `/java` - generate source codes which can be used as input in the Java kernel
-
-
+* `/timeouton` - evaluations are timed out after 60 seconds
+* `/timeoutoff` - evaluations aren't timed out
 
 Installed kernel files:
 
