@@ -26,7 +26,7 @@
   * [Developer FAQ](./Developer-FAQ) 
   * [Maven](./Maven-usage)
   * [JShell](./JShell-usage)
-  * [BeakerX](./BeakerX-usage)
+  * [BeakerX / Jupyter Lab](./BeakerX-usage)
   * [Java library](./Java-usage)
     * [Type Hierarchy](./Class-hierarchy)
     * [Parser](./Parser) 
