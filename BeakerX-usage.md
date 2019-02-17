@@ -1,8 +1,10 @@
  
 ## BeakerX kernel
 
-A Symja MMA mode [BeakerX Kernel](http://beakerx.com) can be found in the Maven artifact:
+A Symja MMA mode [BeakerX kernel](http://beakerx.com) can be found in the Maven artifact:
 * [matheclipse-beakerx](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/matheclipse-beakerx)  - Maven: [snapshot JARS](https://oss.sonatype.org/content/repositories/snapshots/org/matheclipse/)
+
+Auto-complete of a function name is triggered in a SymjaMMA input cell, after the `TAB` key was pressed (i.e. type `Int` and get a list of suggestions to complete the function name).
 
 The mode for the output cell format can be set with some "meta command":
 
@@ -36,7 +38,6 @@ Lib/site-packages/beakerx/kernel/symjamma/lib/hipparchus-ode-1.4.jar
 Lib/site-packages/beakerx/kernel/symjamma/lib/hipparchus-optim-1.4.jar
 Lib/site-packages/beakerx/kernel/symjamma/lib/hipparchus-stat-1.4.jar
 Lib/site-packages/beakerx/kernel/symjamma/lib/jas-2.6.5961.jar
-Lib/site-packages/beakerx/kernel/symjamma/lib/javalin-1.7.0.jar
 Lib/site-packages/beakerx/kernel/symjamma/lib/jsr305.jar
 Lib/site-packages/beakerx/kernel/symjamma/lib/log4j-api-2.5.jar
 Lib/site-packages/beakerx/kernel/symjamma/lib/log4j-core-2.5.jar
@@ -95,10 +96,7 @@ to file `Lib/site-packages/beakerx_magics/__init__.py`
 Lib/site-packages/beakerx_magics/symjamma_magic.py
 ```
 
-Run `beakerx install` to get the kernel installed in `share` folder:
+Run `beakerx install` again, to get the kernel installed in the `share` folder:
 
 `[InstallKernelSpec] Installed kernelspec symjamma in C:\Users\dev\Anaconda3\share\jupyter\kernels\symjamma`
-
-## Groovy example with Symja Java calls
-
-* a Symja example in a [BeakerX Groovy notebook](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/beakerx/SymjaGroovy.ipynb)
+ 
