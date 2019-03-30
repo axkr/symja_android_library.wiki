@@ -11,7 +11,7 @@ The converter include 2 programs which generate Java files for the Symja package
 * the converter `ConvertRubiUtilityFunctions.java`  for converting the Rubi utility function rules `/Rubi/IntegrationUtilityFunctions.m`  into Java source codes `UtilityFunctionsXXX` (`XXX` counter for generated source files).
 
 
-The generated rules for the package `org.matheclipse.core.integrate.rubi` are loaded in the static initializer part of the `Integrate#setUp()` method.
+The generated rules for the package `org.matheclipse.core.integrate.rubi` are loaded in the `Integrate#setUp()` method.
 
 **Notes:**
 * in the file `RubiRules4.16.0_FullLHS.m` the line number in which a rule appears corresponds to the Rubi rule number.
