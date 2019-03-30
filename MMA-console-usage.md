@@ -34,7 +34,7 @@ and call for example the `DotProduct[]` function:
 a*d+b*e+c*f
 ```
 
-There are additional commands to run MMAConsole and get the result back to the caller
+There are additional arguments to run MMAConsole and get the result back to the caller
 *  `-c` or `-code` <command>                       run the command
 *  `-f` or `-function` <function> -args arg1 arg2  run the function
 
