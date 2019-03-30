@@ -34,6 +34,7 @@ and call for example the `DotProduct[]` function:
 a*d+b*e+c*f
 ```
 
+
 ### Examples
 
 ```mma
@@ -86,3 +87,5 @@ Sin[x]-2/3*Sin[x]^3+Sin[x]^5/5
 >>> Refine[Abs[n*Abs[m]], n<0]
 -n*Abs[m]
 ```
+
+[MMAConsole JUnit tests](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/core/system/MMAConsoleTestSingleRun.java)
