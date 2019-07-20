@@ -27,6 +27,7 @@ There are some Symja functions which can create output strings in a special form
 
 * [FullForm](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/FullForm.md)
 * [JavaForm](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/JavaForm.md)
+* [JSForm](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/JSForm.md)
 * [MathMLForm](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/MathMLForm.md) 
 * [TeXForm](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/TeXForm.md)
 
