@@ -31,9 +31,9 @@ There are some Symja functions which can create output strings in a special form
 * [MathMLForm](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/MathMLForm.md) 
 * [TeXForm](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/TeXForm.md)
 
-We provide a way to render plots without a servlet engine or web server. To do that, we write an output HTML file to disk and use the default browser on the desktop to load it. 
+We provide a way to render plots in the `PRINT` phase without a servlet engine or web server. To do that, we write an output HTML file to disk and use the default browser on the desktop to load it. 
 
-These Symja console functions render plots in an output HTML file to disk:
+These Symja functions render plots in an output HTML file to disk:
 
 * [Manipulate](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/Manipulate.md)
 * [Plot](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/Plot.md)
