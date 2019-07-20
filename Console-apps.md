@@ -15,7 +15,7 @@ The first functional block, the `READ` phase, reads some text containing code an
  
 The Scanner separates the input text in tokens (the building "text blocks" of the program) and then the [Parser](./Parser) takes this series of tokens and produces an [Abstract Syntax Tree (AST)](./Class-hierarchy), a hierarchical representation of the source code.
 
-Once we have an AST we’ll be able to evaluate the expression to produce a result in the `EVAL` phase. This phase will be more complex than what we’ve seen until now, the [EvalEngine#eval()](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/eval/EvalEngine.java) method will recursively evaluate the AST and return the resulting evaluated symbolic expression.
+Once we have an AST weâ€™ll be able to evaluate the expression to produce a result in the `EVAL` phase. This phase will be more complex than what weâ€™ve seen until now, the [EvalEngine#eval()](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/eval/EvalEngine.java) method will recursively evaluate the AST and return the resulting evaluated symbolic expression.
 
 The built-in symbols and functions defined by Symja are implemented in the [BuiltInSymbol class](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/expression/BuiltInSymbol.java) with their name and corresponding function attributes. The built-in functions are implemented in the package [org.matheclipse.core.builtin](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/builtin)
 
@@ -29,4 +29,12 @@ There are some Symja functions which can create output strings in a special form
 * [JavaForm](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/JavaForm.md)
 * [MathMLForm](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/MathMLForm.md) 
 * [TeXForm](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/TeXForm.md)
+
+We provide a way to render plots without a servlet engine or web server. To do that, we write an output HTML file to disk and use the default browser on the desktop to load it. 
+
+These Symja console functions render plots in an output HTML file to disk:
+
+* [Manipulate](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/Manipulate.md)
+* [Plot](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/Plot.md)
+* [Plot3D](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/Plot3D.md)
 
