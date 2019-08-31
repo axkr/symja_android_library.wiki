@@ -55,7 +55,7 @@ The following line will print the same result: `Cos(x)^2-Sin(x)^2`, because `dif
 			System.out.println("Out[3]: " + result.toString());
 ```
 
-Evaluate the last result (`%` or `$ans` contains the _last answer_)
+Evaluate the last result (`%` contains the _last answer_)
 
 ```
 			result = util.eval("%+cos(x)^2");
@@ -80,8 +80,6 @@ The following line will print: `2/3*Cos(x)^3-1/5*Cos(x)^5-Cos(x)`
 ```
 
 Set the value of a variable `a` to 10.
-
-**Note**: in server mode ( `org.matheclipse.core.basic.Config.SERVER_MODE = true;` ) the variable name must have a preceding `$` character.
 
 ```
 			result = util.eval("a=10");
