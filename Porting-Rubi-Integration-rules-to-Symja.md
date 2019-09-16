@@ -30,7 +30,7 @@ The JUnit Rubi tests suite include the following files (not working completly at
 
 ## Rule-preparation and JUnit creation from within Mathematica
 
-The full-form of all Rubi rules is directly created from the within Mathematica's internal `DownValues` to ensure that they are in the correct order and that we are working with the exact same syntax, that Mathematica sees. We store the rules on separate lines in the form `rhs := lhs`, where `rhs` is the `FullForm` of the right-hand-side of the rule and `lhs` is the left-hand-side in `InputForm`. We do this to be absolutely sure that SymJa gets the correct pattern in `lhs`. If any problems appear, we could use `FullForm` for the `rhs` as well, but this would substentially increase the file-size.
+The full-form of all Rubi rules is directly created from the within Mathematica's internal `DownValues` to ensure that they are in the correct order and that we are working with the exact same syntax, that Mathematica sees. We store the rules on separate lines in the form `lhs := rhs`, where `lhs` is the `FullForm` of the left-hand-side of the rule and `rhs` is the right-hand-side in `InputForm`. We do this to be absolutely sure that SymJa gets the correct pattern in `lhs`. If any problems appear, we could use `FullForm` for the `rhs` as well, but this would substentially increase the file-size.
 
 The conversion consists of the following steps
 
