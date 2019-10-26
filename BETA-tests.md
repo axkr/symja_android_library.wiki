@@ -1,7 +1,7 @@
 
 In the main menu of the app choose the entry "Programming"
 
-In the "Console" tab you can evaluate the Symja expression
+In the "Console" tab you can evaluate the Symja expression with the "Run" button:
 
 ![ncalc_console](https://user-images.githubusercontent.com/3109793/67614228-6f4f7700-f7b9-11e9-8385-01fb9252a9a9.png)
 
