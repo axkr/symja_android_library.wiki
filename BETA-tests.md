@@ -1,5 +1,5 @@
 
-In the main menu of the app choose the entry "Programming"
+In the main menu of the Android app choose the entry "Programming"
 
 In the "Console" tab you can evaluate the Symja expression with the "Run" button:
 
