@@ -5,7 +5,7 @@ If you would like to help the latest Android app, please register as a Beta test
 In the main menu in the upper left corner of the Android app choose the entry 
 - **Programming**
 
-In the "Console" tab you can evaluate the Symja expression with the "Run" button:
+In the "Console" of the **Programming** activity tab you can evaluate the Symja expression with the **Run** button:
 
 ![ncalc_console](https://user-images.githubusercontent.com/3109793/67614228-6f4f7700-f7b9-11e9-8385-01fb9252a9a9.png)
 
