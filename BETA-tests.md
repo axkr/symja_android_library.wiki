@@ -2,7 +2,7 @@ If you would like to help the latest Android app, please register as a Beta test
 - https://play.google.com/apps/testing/com.duy.calculator.free
 
 
-In the main menu inthe upper left corner of the Android app choose the entry **Programming**
+In the main menu in the upper left corner of the Android app choose the entry **Programming**
 
 In the "Console" tab you can evaluate the Symja expression with the "Run" button:
 
@@ -12,7 +12,7 @@ In the "Document" tab you can search for example function calls:
 
 ![ncalc_document](https://user-images.githubusercontent.com/3109793/67614238-ac1b6e00-f7b9-11e9-90fb-97c2e870fc34.png)
 
-The functions [Manipulate](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/Manipulate.md), [Plot](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/Plot.md),[ParametricPlot](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/ParametricPlot.md),[Plot3D](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/Plot3D.md), [ListPlot](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/ListPLot.md) are functions which show a graphical output if evaluated in the console.
+The functions [Manipulate](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/Manipulate.md), [Plot](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/Plot.md), [ParametricPlot](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/ParametricPlot.md), [Plot3D](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/Plot3D.md), [ListPlot](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/ListPLot.md), [ListLinePlot](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/ListLinePlot.md) are functions which show a graphical output if evaluated in the console.
 
 The function [TreeForm](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/TreeForm.md) shows a math expression as a graph.
 
