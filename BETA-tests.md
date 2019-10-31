@@ -9,7 +9,7 @@ In the "Console" of the **Programming** activity tab you can now evaluate a Symj
 
 ![ncalc_console](https://user-images.githubusercontent.com/3109793/67614228-6f4f7700-f7b9-11e9-8385-01fb9252a9a9.png)
 
-In the "Document" tab you can search for example function calls:
+In the "Document" tab you can search for example function calls and copy some example expressions:
 
 ![ncalc_document](https://user-images.githubusercontent.com/3109793/67614238-ac1b6e00-f7b9-11e9-90fb-97c2e870fc34.png)
 
