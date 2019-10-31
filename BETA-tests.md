@@ -1,4 +1,4 @@
-If you would like to help the latest Symja engine in an Android app, please register as a Beta tester in the Google play store to this app:
+If you would like to help testing the latest Symja engine in an Android app, please register as a Beta tester in the Google play store for this app:
 - https://play.google.com/apps/testing/com.duy.calculator.free
 
 
