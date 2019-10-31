@@ -2,7 +2,8 @@ If you would like to help the latest Android app, please register as a Beta test
 - https://play.google.com/apps/testing/com.duy.calculator.free
 
 
-In the main menu in the upper left corner of the Android app choose the entry **Programming**
+In the main menu in the upper left corner of the Android app choose the entry 
+- **Programming**
 
 In the "Console" tab you can evaluate the Symja expression with the "Run" button:
 
