@@ -15,7 +15,7 @@ In the "Document" tab you can search for example function calls and copy some ex
 
 The functions [Manipulate](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/Manipulate.md), [Plot](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/Plot.md), [ParametricPlot](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/ParametricPlot.md), [Plot3D](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/Plot3D.md), [ListPlot](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/ListPLot.md), [ListLinePlot](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/ListLinePlot.md) show a graphical output if evaluated in the console.
 
-The function [JSForm](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/JSForm.md) shows the JavaScript expression which is used to create the output
+The function [JSForm](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/JSForm.md) shows the JavaScript expression which is used to create the graphics output
 
 The function [TreeForm](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/TreeForm.md) shows a math expression as a graph.
 
