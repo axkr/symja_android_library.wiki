@@ -1,6 +1,6 @@
 If you would like to help testing the latest Symja engine in an Android app, please register as a Beta tester in the Google play store for this app:
 - https://play.google.com/apps/testing/com.duy.calculator.free
-
+- https://youtu.be/fqjuFEA848s
 
 In the main menu of the app in the upper left corner choose the menu entry 
 - **Programming**
