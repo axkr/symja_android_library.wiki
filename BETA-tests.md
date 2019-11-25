@@ -7,11 +7,11 @@ In the main menu of the app in the upper left corner choose the menu entry
 
 In the "Console" of the **Programming** activity tab you can now evaluate a Symja expression with the **Run** button:
 
-![ncalc_console](https://user-images.githubusercontent.com/3109793/67614228-6f4f7700-f7b9-11e9-8385-01fb9252a9a9.png)
+![ncalc_console](https://user-images.githubusercontent.com/3109793/67614228-6f4f7700-f7b9-11e9-8385-01fb9252a9a9.png | width=250)
 
 In the "Document" tab you can search for example function calls and copy some example expressions:
 
-![ncalc_document](https://user-images.githubusercontent.com/3109793/67614238-ac1b6e00-f7b9-11e9-90fb-97c2e870fc34.png)
+![ncalc_document](https://user-images.githubusercontent.com/3109793/67614238-ac1b6e00-f7b9-11e9-90fb-97c2e870fc34.png | width=250)
 
 The functions [Manipulate](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/Manipulate.md), [Plot](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/Plot.md), [ParametricPlot](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/ParametricPlot.md), [Plot3D](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/Plot3D.md), [ListPlot](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/ListPLot.md), [ListLinePlot](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/ListLinePlot.md) show a graphical output if evaluated in the console.
 
