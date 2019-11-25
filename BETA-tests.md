@@ -7,7 +7,7 @@ In the main menu of the app in the upper left corner choose the menu entry
 
 In the "Console" of the **Programming** activity tab you can now evaluate a Symja expression with the **Run** button:
 
-![ncalc_console](https://user-images.githubusercontent.com/3109793/67614228-6f4f7700-f7b9-11e9-8385-01fb9252a9a9.png | width=250)
+<img src="https://user-images.githubusercontent.com/3109793/67614228-6f4f7700-f7b9-11e9-8385-01fb9252a9a9.png" width="250">
 
 In the "Document" tab you can search for example function calls and copy some example expressions:
 
