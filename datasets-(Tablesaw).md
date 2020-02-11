@@ -3,7 +3,7 @@
 
 The `Dataset` type is implemented with the [tablesaw dataframe library](https://github.com/jtablesaw/tablesaw)
 
-`Dataset` objects can be created with [SemanticImport](https://github.com/axkr/symja_android_library/blob/tablesaw/symja_android_library/doc/functions/SemanticImport.md) and [SemanticImportString](https://github.com/axkr/symja_android_library/blob/tablesaw/symja_android_library/doc/functions/SemanticImportString.md) functions.
+`Dataset` objects can be created with [SemanticImport](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/SemanticImport.md) and [SemanticImportString](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/SemanticImportString.md) functions.
 
 ```
 >> ds=SemanticImportString("Products,Sales,Market_Share
