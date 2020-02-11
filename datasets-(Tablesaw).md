@@ -47,3 +47,10 @@ With the `Normal' function the Dataset can be converted into a Symja expression.
 >> ds(All, "Sales") // Normal
 {5500,12200,60000}
 ```
+
+Compute number of times an element is in the column
+
+```
+>> ds(Counts, "Sales")
+<|60000->1,12200->1,5500->1|>
+```
