@@ -10,6 +10,7 @@
      * [Comparisons and Boolean logic](./comparisons-and-boolean-logic)
      * [Strings](./strings)
      * [Lists](./lists)
+     * [Datasets](./datasets-(Tablesaw))
      * [The structure of things](./the-structure-of-things)
      * [Functions and patterns](./functions-and-patterns)
      * [Control statements](./control-statements)
