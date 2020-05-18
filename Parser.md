@@ -51,7 +51,7 @@ The following snippet creates the common Symja syntax parser and returns an `AST
 ...
 ```
 
-The JUnit test classes can be found in the file [ParserTestCase.java](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/parser/test/ParserTestCase.java).
+The JUnit test classes can be found in the file [ParserTestCase.java](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-frontend/src/test/java/org/matheclipse/parser/test/ParserTestCase.java).
 
 
 This snippet creates a Mathematica syntax parser and returns an `ASTNode` instance:
@@ -68,7 +68,7 @@ This snippet creates a Mathematica syntax parser and returns an `ASTNode` instan
 ```
 
 
-The JUnit test classes can be found in the file [RelaxedParserTestCase.java](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/parser/test/RelaxedParserTestCase.java).
+The JUnit test classes can be found in the file [RelaxedParserTestCase.java](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-frontend/src/test/java/org/matheclipse/parser/test/RelaxedParserTestCase.java).
 
 If necessary an `ASTNode` can be transformed to an `IExpr` with the [AST2Expr](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/convert/AST2Expr.java) class.
 
