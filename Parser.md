@@ -3,7 +3,7 @@ The first step in the Symja [interpreter](https://en.wikipedia.org/wiki/Interpre
 The scanner can be found in the class:
 * org.matheclipse.parser.client.Scanner - it is the parent class for the two different parsers used in Symja. 
 
-In the scanner all named (unicode-) characters in an input-string are substituted with their unicode value. 
+Before producing the parsers tokens, all named (unicode-) characters in an input-string are substituted by the scanner with the corresponding unicode character code. 
 * org.matheclipse.parser.client.Characters - for example in the `substituteCharacters()` method the input string
 `"{\[Alpha], \[Phi], \[Pi]}"` will be replaced with their corresponding unicode characters or predefined Symja constants `"{α,ϕ,Pi}"`.   
 
