@@ -1,7 +1,7 @@
 Symja maintains two parsers:
 
 * org.matheclipse.core.parser.ExprParser - which transforms  parsed math expressions directly into the `IExpr` [[Class-hierarchy]]
-* org.matheclipse.parser.client.Parser - a client side parser (package `org.matheclipse.parser.client`) which can be used for example for RPC calls or in a [Google GWT](http://www.gwtproject.org/) environment
+* org.matheclipse.parser.client.Parser - a client side (frontend) parser (package `org.matheclipse.parser.client`) which can be used for example for RPC calls or in a [Google GWT](http://www.gwtproject.org/) environment
 
 ### ExprParser (package org.matheclipse.core.parser)
 
