@@ -5,7 +5,7 @@ The scanner can be found in the class:
 
 In the scanner all named (unicode-) characters in an input-string are substituted with their unicode value. 
 * org.matheclipse.parser.client.Characters - for example in the `substituteCharacters()` method the input string
-`"{\[Alpha], \[Phi], \[Pi]}"` will be replaced with their corresponding unicode characters `"{α,ϕ,π}"`.
+`"{\[Alpha], \[Phi], \[Pi]}"` will be replaced with their corresponding unicode characters or predefined Symja constants `"{α,ϕ,Pi}"`.   
 
 The two parsers can be found in the classes:
 * org.matheclipse.core.parser.ExprParser - which transforms  parsed math expressions directly into the `IExpr` [[Class-hierarchy]]
