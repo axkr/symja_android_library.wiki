@@ -1,8 +1,11 @@
 The first step in the Symja [interpreter](https://en.wikipedia.org/wiki/Interpreter_(computing)) is scanning the input string. The scanner takes in raw source code as a series of characters and produce the tokens that are used in the [parsers](https://en.wikipedia.org/wiki/Parsing) in the next steps.
 
 The scanner can be found in the class:
-* org.matheclipse.parser.client.Scanner - it is the parent class for the two different parsers used in Symja. In the scanner all named (unicode-) characters in an input-string are substituted with their unicode value. For example
-`\[Alpha], \[Phi], \[Pi]` will be replaced with their corresponding unicode characters.
+* org.matheclipse.parser.client.Scanner - it is the parent class for the two different parsers used in Symja. 
+
+In the scanner all named (unicode-) characters in an input-string are substituted with their unicode value. 
+* org.matheclipse.parser.client.Characters - for example in the `substituteCharacters()` method the input string
+`"{\[Alpha], \[Phi], \[Pi]}"` will be replaced with their corresponding unicode characters `{α,ϕ,π}`.
 
 The two parsers can be found in the classes:
 * org.matheclipse.core.parser.ExprParser - which transforms  parsed math expressions directly into the `IExpr` [[Class-hierarchy]]
