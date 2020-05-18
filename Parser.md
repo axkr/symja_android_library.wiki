@@ -1,5 +1,9 @@
-Symja maintains two parsers:
+The first step in the Symja [interpreter](https://en.wikipedia.org/wiki/Interpreter_(computing)) is scanning the input string. The scanner takes in raw source code as a series of characters and produce the tokens that are used in the [parsers](https://en.wikipedia.org/wiki/Parsing) in the next steps.
 
+the scanner can be found in the class:
+* org.matheclipse.parser.client.Scanner - it is the parent class for the two different parsers used in Symja
+
+the two parsers can be found in the classes:
 * org.matheclipse.core.parser.ExprParser - which transforms  parsed math expressions directly into the `IExpr` [[Class-hierarchy]]
 * org.matheclipse.parser.client.Parser - a client side (frontend) parser (package `org.matheclipse.parser.client`) which can be used for example for RPC calls or in a [Google GWT](http://www.gwtproject.org/) environment
 
@@ -35,7 +39,6 @@ This parser doesn't depend on an `EvalEngine` instance and can be used in client
 The parser transforms a string into instances of the [ASTNode](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/parser/client/ast/ASTNode.java) base class.
 
 The following snippet creates the common Symja syntax parser and returns an `ASTNode` instance:
-
 
 ```
 ...
