@@ -2,7 +2,7 @@ The first step in the Symja [interpreter](https://en.wikipedia.org/wiki/Interpre
 
 The scanner can be found in the class:
 * org.matheclipse.parser.client.Scanner - it is the parent class for the two different parsers used in Symja. In the scanner all named (unicode-) characters in an input-string are substituted with their unicode value. For example
-`\[Alpha], \[Phi], \[Pi]' will be replaced with their corresponding unicode characters.
+`\[Alpha], \[Phi], \[Pi]` will be replaced with their corresponding unicode characters.
 
 The two parsers can be found in the classes:
 * org.matheclipse.core.parser.ExprParser - which transforms  parsed math expressions directly into the `IExpr` [[Class-hierarchy]]
