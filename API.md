@@ -1,4 +1,4 @@
-##JSON API Server
+## JSON API Server
 
 An API is available through the [SymjaServer.java](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-api/src/main/java/org/matheclipse/api/SymjaServer.java) which implements a [undertow server](http://undertow.io/).
 
