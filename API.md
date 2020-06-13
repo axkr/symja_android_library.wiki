@@ -51,6 +51,6 @@ and get a response in [JSON format](https://en.wikipedia.org/wiki/JSON).
 The following request parameters are available. The input parameter `i` must be available exactly once.
 The format parameter `f` can be set multiple times.
 - i: the expression which should be evaluated in URL encoded form
-- f: plaintext - returns the result in `plaintext` or `markdown` format
-- f: latex - returns the result in `latex` format
-- f: mathml - returns the result in `mathml` format
+- f: `plaintext` - returns the result in `plaintext` or `markdown` format
+- f: `latex` - returns the result in `latex` format
+- f: `mathml` - returns the result in `mathml` format
