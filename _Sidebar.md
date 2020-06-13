@@ -4,6 +4,7 @@
      * [MMA Console](./MMA-console-usage)
      * [Console](./Console-usage)
   * [Symja Online Web GUI](http://matheclipse.org/)
+  * [JSON API Server](./API)
   * [Android BETA Test](./BETA-tests)
   * [Tutorial](./Tutorial) 
      * [Symbols and assignments](./symbols-and-assignments)
