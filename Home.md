@@ -12,32 +12,10 @@ Features of the Symja language:
 
 * arbitrary precision integers, rational and complex numbers
 * differentiation, integration, equation solving, polynomial and linear algebra functions...
-* a general purpose [Term Rewriting System and Pattern Matching engine](symja_android_library/doc/functions-and-patterns.md)
-* use human readable math expression strings or the internal abstract syntax tree (AST) representation to code in Java. See the [Unit test examples](symja_android_library/matheclipse-core/src/test/java/org/matheclipse/core/system/LowercaseTestCase.java)
+* a general purpose [Term Rewriting System and Pattern Matching engine](https://github.com/axkr/symja_android_library/doc/07-functions-and-patterns.md)
+* use human readable math expression strings or the internal abstract syntax tree (AST) representation to code in Java. See the [Unit test examples](https://github.com/axkr/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/core/system/LowercaseTestCase.java)
 * two [REPLs](https://en.wikipedia.org/wiki/Read%E2%80%93eval%E2%80%93print_loop) are available in the library a [Console.java](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/eval/Console.java) for standard math input and a [MMAConsole.java](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/eval/MMAConsole.java) for Mathematica like syntax input.
 * Symja can also be used interactively in the [Java jshell](https://github.com/axkr/symja_android_library/wiki/JShell-usage)
-
-### Documentation
-
-The best place to begin is the [Tutorial](./doc/index) with the subsections:
-
-
-* [Getting started](./doc/01-getting-started)
-* [Symbols and assignments](./doc/02-symbols-and-assignments)
-* [Comparisons and Boolean logic](./doc/03-comparisons-and-boolean-logic)
-* [Strings](./doc/04-strings)
-* [Lists](./doc/05-lists)
-* [The structure of things](./doc/06-the-structure-of-things)
-* [Functions and patterns](./doc/07-functions-and-patterns)
-* [Control statements](./doc/08-control-statements)
-* [Scoping](./doc/09-scoping)
-* [Plotting graphs and functions](./doc/10-plotting)
-
-#### References
-
-* [Expression types](./doc/97-expression-types) 
-* [Function by category](./doc/98-function-by-category)
-* [Reference of functions and built-in symbols](./doc/99-function-reference) 
 
 ### Demos
 
