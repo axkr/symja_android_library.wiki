@@ -19,25 +19,25 @@ Features of the Symja language:
 
 ### Documentation
 
-The best place to begin is the [Tutorial](./doc/index.md) with the subsections:
+The best place to begin is the [Tutorial](./doc/index) with the subsections:
 
 
-* [Getting started](./doc01-getting-started.md)
-* [Symbols and assignments](./doc02-symbols-and-assignments.md)
-* [Comparisons and Boolean logic](./doc03-comparisons-and-boolean-logic.md)
-* [Strings](./doc04-strings.md)
-* [Lists](./doc05-lists.md)
-* [The structure of things](./doc06-the-structure-of-things.md)
-* [Functions and patterns](./doc07-functions-and-patterns.md)
-* [Control statements](./doc08-control-statements.md)
-* [Scoping](./doc09-scoping.md)
-* [Plotting graphs and functions](./doc10-plotting.md)
+* [Getting started](./doc/01-getting-started)
+* [Symbols and assignments](./doc/02-symbols-and-assignments)
+* [Comparisons and Boolean logic](./doc/03-comparisons-and-boolean-logic)
+* [Strings](./doc/04-strings)
+* [Lists](./doc/05-lists)
+* [The structure of things](./doc/06-the-structure-of-things)
+* [Functions and patterns](./doc/07-functions-and-patterns)
+* [Control statements](./doc/08-control-statements)
+* [Scoping](./doc/09-scoping)
+* [Plotting graphs and functions](./doc/10-plotting)
 
 #### References
 
-* [Expression types](97-expression-types.md) 
-* [Function by category](98-function-by-category.md)
-* [Reference of functions and built-in symbols](99-function-reference.md) 
+* [Expression types](./doc/97-expression-types) 
+* [Function by category](./doc/98-function-by-category)
+* [Reference of functions and built-in symbols](./doc/99-function-reference) 
 
 ### Demos
 
