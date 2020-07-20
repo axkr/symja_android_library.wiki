@@ -17,6 +17,28 @@ Features of the Symja language:
 * two [REPLs](https://en.wikipedia.org/wiki/Read%E2%80%93eval%E2%80%93print_loop) are available in the library a [Console.java](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/eval/Console.java) for standard math input and a [MMAConsole.java](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/eval/MMAConsole.java) for Mathematica like syntax input.
 * Symja can also be used interactively in the [Java jshell](https://github.com/axkr/symja_android_library/wiki/JShell-usage)
 
+### Documentation
+
+The best place to begin is the [Tutorial](./doc/index.md) with the subsections:
+
+
+* [Getting started](./doc01-getting-started.md)
+* [Symbols and assignments](./doc02-symbols-and-assignments.md)
+* [Comparisons and Boolean logic](./doc03-comparisons-and-boolean-logic.md)
+* [Strings](./doc04-strings.md)
+* [Lists](./doc05-lists.md)
+* [The structure of things](./doc06-the-structure-of-things.md)
+* [Functions and patterns](./doc07-functions-and-patterns.md)
+* [Control statements](./doc08-control-statements.md)
+* [Scoping](./doc09-scoping.md)
+* [Plotting graphs and functions](./doc10-plotting.md)
+
+#### References
+
+* [Expression types](97-expression-types.md) 
+* [Function by category](98-function-by-category.md)
+* [Reference of functions and built-in symbols](99-function-reference.md) 
+
 ### Demos
 
 * [Google Appengine web interface symjaweb.appspot.com](http://symjaweb.appspot.com/) - available as open source in this [Github repository](https://github.com/axkr/symja_web) 
