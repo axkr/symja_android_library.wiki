@@ -19,7 +19,8 @@ Features of the Symja language:
 
 ### Documentation
  
-* [Tutorial](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/doc/index.md)
+Start learning the Symja language with the [Tutorial](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/doc/index.md) which includes the following subsections:
+
 * [Getting started](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/doc/01-getting-started.md)
 * [Symbols and assignments](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/doc/02-symbols-and-assignments.md)
 * [Comparisons and Boolean logic](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/doc/03-comparisons-and-boolean-logic.md)
