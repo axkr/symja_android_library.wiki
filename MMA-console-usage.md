@@ -16,7 +16,7 @@ Unzip the download in a separate folder and modify the `symjamma.bat` file to us
 ```
 ### Maven
 
-Alternatively, if you're using the github developer repository you can run 
+Alternatively, if you're using the github developer repository you can run the [Maven](https://maven.apache.org/) command
 
 ```
 mvn -f pom.xml exec:java@mma -pl matheclipse-core
