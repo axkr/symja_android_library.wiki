@@ -4,7 +4,7 @@ Symja can be used as computer algebra system  in a [REPL](https://en.wikipedia.o
 
 Make sure the Oracle Java 8 development kit (JDK8) is installed. At a terminal you can type `java -version` to see if it is installed. 
 
-If not head to the [Oracle JDK8 download page](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and follow the installation instructions.
+If not, head to the [Oracle JDK8 download page](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and follow the installation instructions.
 
 Download the latest Symja release from 
 * [github.com/axkr/symja_android_library/releases](https://github.com/axkr/symja_android_library/releases)
@@ -13,6 +13,13 @@ Unzip the download in a separate folder and modify the `symjamma.bat` file to us
 
 ```
 "%JAVA_HOME%\bin\java" -classpath "lib/*" org.matheclipse.core.eval.MMAConsole  
+```
+### Maven
+
+Alternatively, if you're using the github developer repository you can run 
+
+```
+mvn -f pom.xml exec:java@mma -pl matheclipse-core
 ```
 
 ### Usage
