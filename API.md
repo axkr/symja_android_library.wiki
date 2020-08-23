@@ -55,4 +55,4 @@ The format parameter `f` can be set multiple times.
 - f: `plaintext` - returns the result in `plaintext` or `markdown` format
 - f: `latex` - returns the result in `latex` format
 - f: `mathml` - returns the result in `mathml` format
-- s: `true` - strict Symja expression parsing, if not set a "fuzzy parser" was used to interpret the input expression
+- s: `true` (any value) - strict Symja expression parsing, if omitted or not set a "fuzzy parser" was used to interpret the input expression
