@@ -12,7 +12,7 @@ Download the latest Symja release from
 Unzip the download in a separate folder and modify the `symja.bat` file to use your Java 8 installation path to run the Symja `Console`:
 
 ```
-"%JAVA_HOME%\bin\java" -classpath "lib/*" org.matheclipse.core.eval.Console 
+"%JAVA_HOME%\bin\java" -classpath "lib/*" org.matheclipse.io.eval.Console 
 ```
 
 ### Usage
