@@ -17,10 +17,12 @@ Unzip the download in a separate folder and modify the `jsonapi-server.bat` file
 "%JAVA_HOME%\bin\java" -Dfile.encoding=UTF-8 -classpath "lib/*" org.matheclipse.api.SymjaServer 
 ```
 
-If you start this server you can for example evaluate `D(Sin(x),x)` with the URL
-- http://localhost:8080/api?i=D(Sin(x)%2Cx)&f=latex&f=plaintext&f=sinput&appid=DEMO
+If you start this server
 
 ![JSON API startup](img/json-api-sever.png)
+
+you can for example evaluate `D(Sin(x),x)` with the URL
+- http://localhost:8080/api?i=D(Sin(x)%2Cx)&f=latex&f=plaintext&f=sinput&appid=DEMO
 
 and get a response in [JSON format](https://en.wikipedia.org/wiki/JSON).
 
