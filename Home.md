@@ -45,7 +45,8 @@ Start learning the Symja language with the [Tutorial](https://github.com/axkr/sy
 * [Android App Calculator N+ on Google play store](https://play.google.com/store/apps/details?id=com.duy.calculator.free) - available as open source in this [Github repository](https://github.com/tranleduy2000/ncalc) provides an **IDE mode** to calculate arbitrary Symja expressions.
 
 ### Usage
-
+* [[Symja-browser-usage]] - use Symja in a web browser
+* [[MMA-browser-usage]] - use Symja in a web browser with functions calls similar to Mathematica
 * [[Console-usage]] - use Symja in a REPL
 * [[MMA-console-usage]] - use Symja in a REPL with functions calls similar to Mathematica
 
