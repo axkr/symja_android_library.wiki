@@ -5,6 +5,8 @@ An API is available through the [SymjaServer.java](https://github.com/axkr/symja
 If you start this server you can for example evaluate `D(Sin(x),x)` with the URL
 - http://localhost:8080/api?i=D(Sin(x)%2Cx)&f=latex&f=plaintext&f=sinput&appid=DEMO
 
+![JSON API startup](img/json-api-sever.png)
+
 and get a response in [JSON format](https://en.wikipedia.org/wiki/JSON).
 
 ```
@@ -48,6 +50,7 @@ and get a response in [JSON format](https://en.wikipedia.org/wiki/JSON).
   }
 }
 ```
+
 
 The following request parameters are available. The input parameter `i` must be available exactly once.
 The format parameter `f` can be set multiple times.
