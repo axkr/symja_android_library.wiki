@@ -8,7 +8,12 @@ Alternatively, if you're using the github developer repository you can run this 
 mvn -f pom.xml exec:java@mmaserver -pl matheclipse-io
 ```
 
+The notebook interface should be opened in the browser URL:
 
+```
+http://localhost:8081/mmaindex.html
+```
 
+![MMA mode browser notebook screenshot](img/mma-browser-usage-001.png)
 
 
