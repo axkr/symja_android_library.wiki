@@ -15,4 +15,6 @@ http://localhost:8081/index.html
 ```
 
 
+![Symja browser notebook screenshot](img/symja-browser-usage-001.png)
+
 
