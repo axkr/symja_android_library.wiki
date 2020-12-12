@@ -51,6 +51,16 @@ and get a response in [JSON format](https://en.wikipedia.org/wiki/JSON).
 }
 ```
 
+### Maven
+
+Alternatively, if you're using the github developer repository you can run this [Maven](https://maven.apache.org/) command inside a [Gitpod ready-to-code](https://gitpod.io/#https://github.com/axkr/symja_android_library) console.
+
+```
+mvn -f pom.xml exec:java@api -pl matheclipse-api
+```
+
+ 
+
 
 The following request parameters are available. The input parameter `i` must be available exactly once.
 The format parameter `f` can be set multiple times.
