@@ -69,6 +69,9 @@ The format parameter `f` can be set multiple times.
 - f: `mathml` - returns the result in `mathml` format
 - s: `true` (any value) - strict Symja expression parsing, if omitted or not set a "fuzzy parser" was used to interpret the input expression
 
+See the specification for [symja.org](https://symja.org/)
+- [openapi.yaml](https://github.com/axkr/symja_android_library/blob/master/openapi.yaml)
+
 ### Simple client example
 
 ```
