@@ -12,8 +12,16 @@ Download the latest Symja release from
 Unzip the download in a separate folder and modify the `symja.bat` file to use your Java 8 installation path to run the Symja `Console`:
 
 ```
-"%JAVA_HOME%\bin\java" -classpath "lib/*" org.matheclipse.core.eval.Console 
+"%JAVA_HOME%\bin\java" -classpath "lib/*" org.matheclipse.io.eval.Console 
 ```
+### Maven
+
+Alternatively, if you're using the github developer repository you can run this [Maven](https://maven.apache.org/) command inside a [Gitpod ready-to-code](https://gitpod.io/#https://github.com/axkr/symja_android_library) console.
+
+```
+mvn -f pom.xml exec:java@symja -pl matheclipse-io
+```
+
 
 ### Usage
 

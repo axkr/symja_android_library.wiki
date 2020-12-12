@@ -1,5 +1,8 @@
 
   * [Home](./Home)
+  * [Browser Apps](./Browser-apps)
+     * [MMA web browser notebook](./MMA-browser-usage)
+     * [Symja web browser notebook](./Symja-browser-usage)
   * [Console Apps](./Console-apps)
      * [MMA Console](./MMA-console-usage)
      * [Console](./Console-usage)
