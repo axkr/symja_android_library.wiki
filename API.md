@@ -2,6 +2,8 @@
 
 An API is available through the [SymjaServer.java](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-api/src/main/java/org/matheclipse/api/SymjaServer.java) which implements a [undertow server](http://undertow.io/).
 
+***
+
 ### Installation
 
 Make sure the Oracle Java 8 development kit (JDK8) is installed. At a terminal you can type `java -version` to see if it is installed. 
@@ -16,6 +18,8 @@ Unzip the download in a separate folder and modify the `jsonapi-server.bat` file
 ```
 "%JAVA_HOME%\bin\java" -Dfile.encoding=UTF-8 -classpath "lib/*" org.matheclipse.api.SymjaServer 
 ```
+
+***
 
 If you start this server
 
@@ -68,6 +72,8 @@ and get a response in [JSON format](https://en.wikipedia.org/wiki/JSON).
 }
 ```
 
+***
+
 ### Maven
 
 Alternatively, if you're using Maven you can run this [Maven](https://maven.apache.org/) command:
@@ -75,6 +81,8 @@ Alternatively, if you're using Maven you can run this [Maven](https://maven.apac
 ```
 mvn -f pom.xml exec:java@api -pl matheclipse-api
 ```
+
+***
 
 ### Query Parameters
 
@@ -88,6 +96,8 @@ The format parameter `f` can be set multiple times.
 
 See the specification for [symja.org](https://symja.org/)
 - [openapi.yaml](https://github.com/axkr/symja_android_library/blob/master/openapi.yaml)
+
+***
 
 ### Simple client example
 
