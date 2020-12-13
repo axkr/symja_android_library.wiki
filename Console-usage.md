@@ -14,6 +14,9 @@ Unzip the download in a separate folder and modify the `symja.bat` file to use y
 ```
 "%JAVA_HOME%\bin\java" -classpath "lib/*" org.matheclipse.io.eval.Console 
 ```
+
+***
+
 ### Maven
 
 Alternatively, if you're using Maven you can run this [Maven](https://maven.apache.org/) command:
@@ -22,12 +25,15 @@ Alternatively, if you're using Maven you can run this [Maven](https://maven.apac
 mvn -f pom.xml exec:java@symja -pl matheclipse-io
 ```
 
+***
 
 ### Usage
 
 The available predefined function names in the console are described in the 
 
 * [/doc/functions folder](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/doc/functions) 
+
+***
 
 ### Examples
 
