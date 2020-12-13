@@ -17,7 +17,7 @@ Unzip the download in a separate folder and modify the `guisymjamma.bat` file to
 
 ### Maven
 
-Alternatively, if you're using the github developer repository you can run this [Maven](https://maven.apache.org/) command inside a [Gitpod ready-to-code](https://gitpod.io/#https://github.com/axkr/symja_android_library) console.
+Alternatively, if you're using Maven you can run this [Maven](https://maven.apache.org/) command:
 
 ```
 mvn -f pom.xml exec:java@mmaserver -pl matheclipse-io
