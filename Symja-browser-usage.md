@@ -15,6 +15,8 @@ Unzip the download in a separate folder and modify the `guisymja.bat` file to us
 "%JAVA_HOME%\bin\java" -Dfile.encoding=UTF-8 -classpath "lib/*" org.matheclipse.io.servlet.ServletServer
 ```
 
+***
+
 ### Maven
 
 Alternatively, if you're using Maven you can run this [Maven](https://maven.apache.org/) command:
@@ -22,6 +24,8 @@ Alternatively, if you're using Maven you can run this [Maven](https://maven.apac
 ```
 mvn -f pom.xml exec:java@server -pl matheclipse-io
 ```
+
+***
 
 The notebook interface should be opened in the browser URL:
 
