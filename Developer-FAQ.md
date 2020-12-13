@@ -8,7 +8,7 @@
 * you can find it in the [/doc/functions](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/doc/functions) folder
 * the language documentation can be found in the [/doc](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/doc) folder
 
-## How can I define a new Symja function name in Java?
+## How can I define a new Symja built-in function name in Java?
 * add the new name to [AST2Expr.FUNCTION_STRINGS](https://github.com/axkr/symja_android_library/blob/d3200ef4f70716770e9d5b6761087827c380522e/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/convert/AST2Expr.java#L221)
 * run the development tool [FunctionIDGenerator](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/tools/src/main/java/org/matheclipse/core/preprocessor/FunctionIDGenerator.java) and copy the generated source code to the file [ID.java](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/expression/ID.java)
 * run the development tool [BuiltinGenerator](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/tools/src/main/java/org/matheclipse/core/preprocessor/BuiltinGenerator.java) and replace the corresponding section with the generated source code in the file [S.java](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/expression/S.java)
