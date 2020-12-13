@@ -8,18 +8,20 @@
 * you can find it in the [/doc/functions](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/doc/functions) folder
 * the language documentation can be found in the [/doc](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/doc) folder
 
-## How can I define a new Symja built-in function name in Java?
-* add the new name to [AST2Expr.FUNCTION_STRINGS](https://github.com/axkr/symja_android_library/blob/d3200ef4f70716770e9d5b6761087827c380522e/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/convert/AST2Expr.java#L221)
-* run the development tool [FunctionIDGenerator](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/tools/src/main/java/org/matheclipse/core/preprocessor/FunctionIDGenerator.java) and copy the generated source code to the file [ID.java](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/expression/ID.java)
-* run the development tool [BuiltinGenerator](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/tools/src/main/java/org/matheclipse/core/preprocessor/BuiltinGenerator.java) and replace the corresponding section with the generated source code in the file [S.java](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/expression/S.java)
-* if you like you can define Java "function stubs" for your function in the file [F.java](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/expression/F.java)
-* if you plan to implement a bunch of new built-in functions you can [open an issue](https://github.com/axkr/symja_android_library/issues) and we create the corresponding templates for you.
-
 ## Where are the built-in function implementations in Java?
 
 * package [org.matheclipse.core.builtin](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/builtin) 
 * and package [org.matheclipse.core.reflection.system](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/reflection/system)
 contain the buit-in functions implementation
+
+## How can I define a new Symja built-in function name in Java?
+
+* add the new name to [AST2Expr.FUNCTION_STRINGS](https://github.com/axkr/symja_android_library/blob/d3200ef4f70716770e9d5b6761087827c380522e/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/convert/AST2Expr.java#L221)
+* run the development tool [FunctionIDGenerator](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/tools/src/main/java/org/matheclipse/core/preprocessor/FunctionIDGenerator.java) and copy the generated source code to the file [ID.java](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/expression/ID.java)
+* run the development tool [BuiltinGenerator](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/tools/src/main/java/org/matheclipse/core/preprocessor/BuiltinGenerator.java) and replace the corresponding section with the generated source code in the file [S.java](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/expression/S.java)
+* if you like you can define Java "function stubs" for your function in the file [F.java](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/expression/F.java)
+* if you plan to implement a bunch of new built-in functions you can [open an issue](https://github.com/axkr/symja_android_library/issues) and we create the corresponding templates for you.
+* here is an example commit [#939f6de](https://github.com/axkr/symja_android_library/commit/939f6de87c8604421635b64bff675f913938ebe8) for a simple `Beep()` function.
 
 ## Where are the main basic transformation rules defined?
 
