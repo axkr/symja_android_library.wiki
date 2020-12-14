@@ -55,8 +55,8 @@ contain the buit-in functions implementation
 
 ## Where are the main JUnit tests located?
 
-* the class [CompleteTestSuite](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-io/src/test/java/org/matheclipse/core/system/CompleteTestSuite.java) starts the main JUnit test cases
-* in class [LowercaseTestCase](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-io/src/test/java/org/matheclipse/core/system/LowercaseTestCase.java) you can find an example for almost all built-in functions.
+* the class [CompleteTestSuite](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-io/src/test/java/org/matheclipse/io/system/CompleteTestSuite.java) starts the main JUnit test cases
+* in class [LowercaseTestCase](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-io/src/test/java/org/matheclipse/io/system/LowercaseTestCase.java) you can find an example for almost all built-in functions.
 * the "Rubi Integration" rules implementation has their own JUnit test classes. See: [Porting Rubi Integration rules to Symja](https://github.com/axkr/symja_android_library/wiki/Porting-Rubi-Integration-rules-to-Symja)
 
 ***
