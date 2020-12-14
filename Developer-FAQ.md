@@ -40,8 +40,9 @@ contain the buit-in functions implementation
 ## Where are the parsers defined?
 
 * in package [org.matheclipse.core.parser](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/parser) the main `ExprParser` class is implemented to transform an input string directly to an `IExpr` object
-* the basic parser structures are defined in package [org.matheclipse.parser.client](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/parser/client) this `Parser` can be used on the client side without the whole Symja stuff. Inside Symja the `AST2Expr` class is used to transform the client side `ASTNode` into an `IExpr`.
-* all operators and their affix, associativity, and precedence are defined in the [ASTNodeFactory](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/parser/client/operator/ASTNodeFactory.java) class
+* the basic parser structures are defined in package [org.matheclipse.parser.client](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/matheclipse-frontend/src/main/java/org/matheclipse/parser/client) this `Parser` can be used on the client side without the whole Symja stuff. Inside Symja the `AST2Expr` class is used to transform the client side `ASTNode` into an `IExpr`.
+* all operators and their affix, associativity, and precedence are defined in the [ASTNodeFactory](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-frontende/src/main/java/org/matheclipse/parser/client/operator/ASTNodeFactory.java) class
+* another "fuzzy parser" [FuzzyParser.java](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-api/src/main/java/org/matheclipse/api/parser/FuzzyParser.java) is implemented for the parsing of [JSON API input queries](API).
 
 ***
 
