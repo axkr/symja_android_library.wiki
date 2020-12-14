@@ -1,6 +1,6 @@
 ## Maven Usage
 
-Using Maven, add the following to your `pom.xml`
+Using Maven, add the following to your `pom.xml` if you want to use the core library in your Java program:
 
 ```xml
 <dependencies>
