@@ -30,7 +30,7 @@ mvn -f pom.xml exec:java@server -pl matheclipse-io
 The notebook interface should be opened in the browser URL:
 
 ```
-http://localhost:8081/index.html
+http://localhost:8080/index.html
 ```
 
 
