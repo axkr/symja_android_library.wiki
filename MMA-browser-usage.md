@@ -30,7 +30,7 @@ mvn -f pom.xml exec:java@mmaserver -pl matheclipse-io
 The notebook interface should be opened in the browser URL:
 
 ```
-http://localhost:8081/mmaindex.html
+http://localhost:8080/mmaindex.html
 ```
 
 ![MMA mode browser notebook screenshot](img/mma-browser-usage-001.png)
