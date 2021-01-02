@@ -1,11 +1,12 @@
 
   * [Home](./Home)
-  * [Browser Apps](./Browser-apps)
-     * [MMA web browser notebook](./MMA-browser-usage)
-     * [Symja web browser notebook](./Symja-browser-usage)
-  * [Console Apps](./Console-apps)
-     * [MMA Console](./MMA-console-usage)
-     * [Console](./Console-usage)
+  * Installation
+     * [Browser Apps](./Browser-apps)
+        * [MMA web browser notebook](./MMA-browser-usage)
+        * [Symja web browser notebook](./Symja-browser-usage)
+     * [Console Apps](./Console-apps)
+        * [MMA Console](./MMA-console-usage)
+        * [Console](./Console-usage)
   * [JSON API Server](./API)
   * [Symja Online Demo Web GUI](http://matheclipse.org/)
   * [Android BETA Test](./BETA-tests)
