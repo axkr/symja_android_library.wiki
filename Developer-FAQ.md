@@ -28,6 +28,7 @@ contain the buit-in functions implementation
 * if you like you can define Java "function stubs" for your function in the file [F.java](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/expression/F.java)
 * if you plan to implement a bunch of new built-in functions you can [open an issue](https://github.com/axkr/symja_android_library/issues) and we create the corresponding templates for you.
 * here is an example commit [#939f6de](https://github.com/axkr/symja_android_library/commit/939f6de87c8604421635b64bff675f913938ebe8), [#8d6594a](https://github.com/axkr/symja_android_library/commit/8d6594aac4fe6d4befaeca9cc67c075b9d7fa134) for a simple `Beep()` function.
+* more tips how to [integrating-your-own-java-library-with-the-wxf-format](https://github.com/axkr/symja_android_library/wiki/Functions-preprocessor#integrating-your-own-java-library-with-the-wxf-format)
 
 ***
 
