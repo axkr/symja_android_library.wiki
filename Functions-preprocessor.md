@@ -99,6 +99,6 @@ Now the evaluation of `MyFunction({a,b,c})` returns the first argument `{a,b,c}`
 For creating a quick prototype which can use Symja functions to call your own library, you should consider implementing functions similar to the [BinarySerialize, BinaryDeserialize functions](https://github.com/axkr/symja_android_library/wiki/wxf-format) with the WXF format:
 - https://reference.wolfram.com/language/tutorial/WXFFormatDescription.html 
 
-The implementation which is use in Symja can be found here:
+The implementation which is used in Symja can be found here:
 - https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/expression/WL.java
 - https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-io/src/test/java/org/matheclipse/io/system/WXFTestCase.java
