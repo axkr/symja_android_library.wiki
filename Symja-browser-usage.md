@@ -27,14 +27,17 @@ mvn -f pom.xml exec:java@server -pl matheclipse-io
 
 ***
 
+### Notebook interface
+
 The notebook interface should be opened in the browser URL:
 
 ```
 http://localhost:8080/index.html
 ```
 
-
 ![Symja browser notebook screenshot](img/symja-browser-usage-001.png)
+
+You can search through the help pages by pressing the "question mark" on the right side and inserting the function name. In the following screenshot the help page of the function `Solve` is displayed. Often for the function there is an `Examples` section. If you click on one of the examples it should be copied to the left and executed by the engine.
 
 ![Symja browser help page for function Solve](img/symja-browser-usage-002.png)
 
