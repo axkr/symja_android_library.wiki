@@ -17,16 +17,16 @@ The generated rules for the package `org.matheclipse.core.integrate.rubi` are lo
 * in the file `RubiRules4.16.0_FullLHS.m` the line number in which a rule appears corresponds to the Rubi rule number.
 * the priority in which a rule is used in the pattern-matching corresponds to the Rubi rule number.
 
-The JUnit Rubi tests suite include the following files (not working completly at the moment; see [failed_rubi_tests.txt](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/core/rubi/failed_rubi_tests.txt)):
-  * [AlgebraicFunctions](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/core/rubi/AlgebraicFunctions.java)  
-  * [Exponentials](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/core/rubi/Exponentials.java)  
-  * [HyperbolicFunctions](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/core/rubi/HyperbolicFunctions.java) 
-  * [IndependentTestSuites](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/core/rubi/IndependentTestSuites.java)  
-  * [InverseHyperbolicFunctions](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/core/rubi/InverseHyperbolicFunctions.java) 
-  * [InverseTrigFunctions](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/core/rubi/InverseTrigFunctions.java) 
-  * [Logarithms](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/core/rubi/Logarithms.java) 
-  * [SpecialFunctions](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/core/rubi/SpecialFunctions.java)  
-  * [TrigFunctions](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/core/rubi/TrigFunctions.java)
+The JUnit Rubi tests suite include the following files (not working completly at the moment; see [failed_rubi_tests.txt](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-io/src/test/java/org/matheclipse/core/rubi/failed_rubi_tests.txt)):
+  * [AlgebraicFunctions](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-io/src/test/java/org/matheclipse/core/rubi/AlgebraicFunctions.java)  
+  * [Exponentials](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-io/src/test/java/org/matheclipse/core/rubi/Exponentials.java)  
+  * [HyperbolicFunctions](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-io/src/test/java/org/matheclipse/core/rubi/HyperbolicFunctions.java) 
+  * [IndependentTestSuites](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-io/src/test/java/org/matheclipse/core/rubi/IndependentTestSuites.java)  
+  * [InverseHyperbolicFunctions](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-io/src/test/java/org/matheclipse/core/rubi/InverseHyperbolicFunctions.java) 
+  * [InverseTrigFunctions](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-io/src/test/java/org/matheclipse/core/rubi/InverseTrigFunctions.java) 
+  * [Logarithms](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-io/src/test/java/org/matheclipse/core/rubi/Logarithms.java) 
+  * [SpecialFunctions](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-io/src/test/java/org/matheclipse/core/rubi/SpecialFunctions.java)  
+  * [TrigFunctions](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-io/src/test/java/org/matheclipse/core/rubi/TrigFunctions.java)
 
 ## Rule-preparation and JUnit creation from within Mathematica
 

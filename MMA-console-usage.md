@@ -14,13 +14,18 @@ Unzip the download in a separate folder and modify the `symjamma.bat` file to us
 ```
 "%JAVA_HOME%\bin\java" -classpath "lib/*" org.matheclipse.io.eval.MMAConsole  
 ```
+
+***
+
 ### Maven
 
-Alternatively, if you're using the github developer repository you can run this [Maven](https://maven.apache.org/) command inside a [Gitpod ready-to-code](https://gitpod.io/#https://github.com/axkr/symja_android_library) console.
+Alternatively, if you're using Maven you can run this [Maven](https://maven.apache.org/) command:
 
 ```
 mvn -f pom.xml exec:java@mma -pl matheclipse-io
 ```
+
+***
 
 ### Usage
 
@@ -46,6 +51,8 @@ There are additional arguments to run MMAConsole and get the result back to the 
 *  `-f` or `-function` <function> -args arg1 arg2  run the function
 
 See the [MMAConsole JUnit tests](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/core/system/MMAConsoleTestSingleRun.java) for examples.
+
+***
 
 ### Examples
 
