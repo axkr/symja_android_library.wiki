@@ -36,4 +36,6 @@ http://localhost:8080/index.html
 
 ![Symja browser notebook screenshot](img/symja-browser-usage-001.png)
 
+![Symja browser help page for function Solve](img/symja-browser-usage-002.png)
+
 
