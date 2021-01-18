@@ -70,4 +70,4 @@ contain the buit-in functions implementation
 
 ## How can I generate the Javadoc files with Maven?
 
-* use the command line and run the Maven command `mvn clean javadoc:javadoc` 
+* use the command line and run the Maven command `mvn clean javadoc:javadoc`
