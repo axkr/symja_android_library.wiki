@@ -65,3 +65,9 @@ contain the buit-in functions implementation
 ## What is the preferred Java code formatter?
 
 * the [Google Java Formatter](https://github.com/google/google-java-format), which reformats Java source code to comply with Google Java Style, is used for formatting Java source codes. 
+
+***
+
+## How can I generate the Javadoc files with Maven?
+
+* use the command line and run the Maven command `mvn clean javadoc:javadoc` 
