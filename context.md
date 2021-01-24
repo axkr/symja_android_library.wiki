@@ -42,7 +42,7 @@ Out[3]=
  {0,0,3,0,0}}
 >> rmat // MatrixPlot
 In[4]:= rmat // MatrixPlot
-Out[4]= C:\Users\khart\AppData\Local\Temp\tempfile6272916211180862089.html
+Out[4]= <<<browser-graphics>>>
 >> RowNames[rmat]
 In[5]:= RowNames[rmat]
 Out[5]= {A,B,C,D}
