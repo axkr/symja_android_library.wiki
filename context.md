@@ -24,6 +24,8 @@ You can load [BoolEval.m](https://github.com/szhorvat/BoolEval) from the Github 
 <<"https://raw.githubusercontent.com/szhorvat/BoolEval/master/BoolEval/BoolEval.m"
 ```
 
+Here are some usage examples:
+
 ```mma
 >> <<"https://raw.githubusercontent.com/szhorvat/BoolEval/master/BoolEval/BoolEval.m"
 In[1]:= <<"https://raw.githubusercontent.com/szhorvat/BoolEval/master/BoolEval/BoolEval.m"
@@ -56,6 +58,7 @@ The related unit tests can be executed with the following `TestReport[]` command
 TestReport["https://raw.githubusercontent.com/antononcube/MathematicaForPrediction/master/UnitTests/SSparseMatrix-tests.wlt"]
 ```
 
+Here are some usage examples:
 
 ```mma
 >> <<"https://raw.githubusercontent.com/antononcube/MathematicaForPrediction/master/SSparseMatrix.m"
