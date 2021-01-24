@@ -20,7 +20,7 @@ If you're using the [MMA Console](./MMA-console-usage) or local [MMA web browser
 
 ### BoolEval 
 
-You can load [BoolEval](szhorvat/BoolEval) with this command:
+You can load [BoolEval.m](szhorvat/BoolEval) with this command:
 ```
 <<"https://raw.githubusercontent.com/szhorvat/BoolEval/master/BoolEval/BoolEval.m"
 ```
@@ -32,7 +32,7 @@ You can load [SSparseMatrix.m](https://github.com/antononcube/MathematicaForPred
 <<"https://raw.githubusercontent.com/antononcube/MathematicaForPrediction/master/SSparseMatrix.m"
 ```
 
-```
+```wolfram
 >> <<"https://raw.githubusercontent.com/antononcube/MathematicaForPrediction/master/SSparseMatrix.m"
 In[1]:= <<"https://raw.githubusercontent.com/antononcube/MathematicaForPrediction/master/SSparseMatrix.m"
 >> rmat = MakeSSparseMatrix[
