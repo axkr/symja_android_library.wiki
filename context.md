@@ -16,7 +16,7 @@ The following functions are available to program a package:
 
 ## WL packages
 
-If you're using the [MMA Console](./MMA-console-usage) or local [MMA web browser notebook](./MMA-browser-usage) installation, you can use some of the existing Wolfram language packages.
+If you're using the [MMA Console](./MMA-console-usage) or local [MMA web browser notebook](./MMA-browser-usage) installation, you can use some of the existing open source Wolfram language packages.
 
 ### BoolEval 
 
