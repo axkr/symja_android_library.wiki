@@ -20,15 +20,35 @@ If you're using the [MMA Console](./MMA-console-usage) or local [MMA web browser
 
 ### BoolEval 
 
-You can load [BoolEval.m](szhorvat/BoolEval) with this command:
-```
+You can load [BoolEval.m](szhorvat/BoolEval) from the Github repo with this command:
+
+```mma
 <<"https://raw.githubusercontent.com/szhorvat/BoolEval/master/BoolEval/BoolEval.m"
+```
+
+```mma
+>> <<"https://raw.githubusercontent.com/szhorvat/BoolEval/master/BoolEval/BoolEval.m"
+In[1]:= <<"https://raw.githubusercontent.com/szhorvat/BoolEval/master/BoolEval/BoolEval.m"
+>> array=Range[10]
+In[2]:= array=Range[10]
+Out[2]= {1,2,3,4,5,6,7,8,9,10}
+>> BoolEval[array>3]
+In[3]:= BoolEval[array>3]
+Out[3]= {0,0,0,1,1,1,1,1,1,1}
+>> BoolPick[array,array>3]
+In[4]:= BoolPick[array,array>3]
+Out[4]= {4,5,6,7,8,9,10}
+>> BoolPick[array, Mod[array,3] == 1 && array<5]
+In[5]:= BoolPick[array, Mod[array,3] == 1 && array<5]
+Out[5]= {1,4}
+>> 
 ```
 
 ### SSparseMatrix
 
-You can load [SSparseMatrix.m](https://github.com/antononcube/MathematicaForPrediction) with this command:
-```
+You can load [SSparseMatrix.m](https://github.com/antononcube/MathematicaForPrediction) from the Github repo with this command:
+
+```mma
 <<"https://raw.githubusercontent.com/antononcube/MathematicaForPrediction/master/SSparseMatrix.m"
 ```
 
