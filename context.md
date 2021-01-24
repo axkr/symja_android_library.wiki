@@ -10,7 +10,16 @@ The following functions are available to program a package:
 * [EndPackage](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/EndPackage.md)
 * [Context](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/Context.md) 
 
-If you're using the [MMA Console](./MMA-console-usage) or [MMA web browser notebook](./MMA-browser-usage) you can us some of the existing Wolfram language packages.
+## WL packages
+
+If you're using the [MMA Console](./MMA-console-usage) or local [MMA web browser notebook](./MMA-browser-usage) installation, you can use some of the existing Wolfram language packages.
+
+### BoolEval 
+
+You can load [BoolEval](szhorvat/BoolEval) with this command:
+```
+<<"https://raw.githubusercontent.com/szhorvat/BoolEval/master/BoolEval/BoolEval.m"
+```
 
 ### SSparseMatrix
 
@@ -93,9 +102,3 @@ Out[12]=
  {0,0,3,0,0}}
 ```
 
-### BoolEval 
-
-You can load [BoolEval](szhorvat/BoolEval) with this command:
-```
-<<"https://raw.githubusercontent.com/szhorvat/BoolEval/master/BoolEval/BoolEval.m"
-```
