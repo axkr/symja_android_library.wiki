@@ -18,7 +18,7 @@ If you're using the [MMA Console](./MMA-console-usage) or local [MMA web browser
 
 ### BoolEval 
 
-You can load [BoolEval.m](szhorvat/BoolEval) from the Github repo with this command:
+You can load [BoolEval.m](https://github.com/szhorvat/BoolEval) from the Github repo with this command:
 
 ```mma
 <<"https://raw.githubusercontent.com/szhorvat/BoolEval/master/BoolEval/BoolEval.m"
