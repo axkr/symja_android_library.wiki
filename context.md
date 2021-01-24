@@ -50,6 +50,13 @@ You can load [SSparseMatrix.m](https://github.com/antononcube/MathematicaForPred
 <<"https://raw.githubusercontent.com/antononcube/MathematicaForPrediction/master/SSparseMatrix.m"
 ```
 
+The related unit tests can be executed with the following `TestReport[]` command, but take some minutes to run through:
+
+```mma
+TestReport["https://raw.githubusercontent.com/antononcube/MathematicaForPrediction/master/UnitTests/SSparseMatrix-tests.wlt"]
+```
+
+
 ```mma
 >> <<"https://raw.githubusercontent.com/antononcube/MathematicaForPrediction/master/SSparseMatrix.m"
 In[1]:= <<"https://raw.githubusercontent.com/antononcube/MathematicaForPrediction/master/SSparseMatrix.m"
