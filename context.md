@@ -32,7 +32,7 @@ You can load [SSparseMatrix.m](https://github.com/antononcube/MathematicaForPred
 <<"https://raw.githubusercontent.com/antononcube/MathematicaForPrediction/master/SSparseMatrix.m"
 ```
 
-```wolfram
+```mma
 >> <<"https://raw.githubusercontent.com/antononcube/MathematicaForPrediction/master/SSparseMatrix.m"
 In[1]:= <<"https://raw.githubusercontent.com/antononcube/MathematicaForPrediction/master/SSparseMatrix.m"
 >> rmat = MakeSSparseMatrix[
