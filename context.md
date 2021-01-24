@@ -1,3 +1,7 @@
+- [Context functions](#context-functions) 
+- [BoolEval WL package](#booleval) 
+- [SSparseMatrix WL package](#ssparsematrix ) 
+
 ## Context functions
  
 A package can be loaded with the `Get("file-name.m")` function or in operator form `<<` with `<<"file-name.m"` 
