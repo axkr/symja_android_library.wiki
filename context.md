@@ -14,7 +14,7 @@ A "script-"package can be loaded with the `Get("file-name.m")` function or in op
 
 ## WL packages
 
-If you're using the [MMA Console](./MMA-console-usage) or local [MMA web browser notebook](./MMA-browser-usage) installation, you can use some of the existing open source Wolfram language packages.
+If you're using the [MMA Console](./MMA-console-usage) or local [MMA web browser notebook](./MMA-browser-usage) installation, you can use some of the existing open source [Wolfram Language(Wikipedia)](https://en.wikipedia.org/wiki/Wolfram_Language) packages.
 
 ### BoolEval 
 
