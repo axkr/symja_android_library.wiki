@@ -1,4 +1,5 @@
 - [Context functions](#context-functions) 
+- [WL packages suuport](#wl-packages) 
 - [BoolEval WL package](#booleval) 
 - [SSparseMatrix WL package](#ssparsematrix ) 
 
