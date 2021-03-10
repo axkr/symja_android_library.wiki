@@ -1,8 +1,8 @@
-- [Context functions](#context-functions) 
-- [WL packages suuport](#wl-packages) 
-- [BoolEval WL package](#booleval) 
-- [SSparseMatrix WL package](#ssparsematrix ) 
-
+  * [Context functions](#context-functions) 
+  * [Wolfram language packages support](#wl-packages) 
+     * [BoolEval WL package](#booleval) 
+     * [SSparseMatrix WL package](#ssparsematrix ) 
+ 
 ## Context functions
  
 A "script-"package can be loaded with the `Get("file-name.m")` function or in operator form `<<` with `<<"file-name.m"`. The following functions are available to develop a package:
