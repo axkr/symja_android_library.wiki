@@ -71,3 +71,9 @@ contain the buit-in functions implementation
 ## How can I generate the Javadoc files with Maven?
 
 * use the command line and run the Maven command `mvn clean javadoc:javadoc`
+
+***
+
+## How can the Maven dependencies be used with Gradle
+
+* see for example ElasticSearch: https://stackoverflow.com/a/67210051/24819
