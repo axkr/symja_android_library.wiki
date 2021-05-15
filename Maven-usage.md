@@ -30,7 +30,7 @@ Using Maven, add the following to your `pom.xml` if you want to use the core (an
 </repositories>
 ```
 
-If you would like to use fast integer factorization, add after Symja initialisation:
+If you would like to use the fast integer factorization, add this after Symja initialization:
 
 ```
 Config.PRIME_FACTORS = new BigIntegerPrimality();
