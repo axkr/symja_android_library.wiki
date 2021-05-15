@@ -1,13 +1,18 @@
 ## Maven Usage
 
-Using Maven, add the following to your `pom.xml` if you want to use the core library in your Java program:
+Using Maven, add the following to your `pom.xml` if you want to use the core (and `gpl` module which is licensed under GPL) library in your Java program:
 
 ```xml
 <dependencies>
   <dependency>
     <groupId>org.matheclipse</groupId>
       <artifactId>matheclipse-core</artifactId>
-	  <version>1.0.0-SNAPSHOT</version>
+	  <version>2.0.0-SNAPSHOT</version>
+    </dependency>
+  <dependency>
+    <groupId>org.matheclipse</groupId>
+      <artifactId>matheclipse-gpl</artifactId>
+	  <version>2.0.0-SNAPSHOT</version>
     </dependency>
 </dependencies>
 
@@ -23,6 +28,12 @@ Using Maven, add the following to your `pom.xml` if you want to use the core lib
     </snapshots>
   </repository>
 </repositories>
+```
+
+If you would like to use fast integer factorization, add after Symja initialisation:
+
+```
+Config.PRIME_FACTORS = new BigIntegerPrimality();
 ```
 
 and run
@@ -47,11 +58,4 @@ With the following command you can build a fat jar which contains all needed cla
 
 ```
 mvn assembly:single -pl matheclipse-core
-```
-
-The *Excelsior JET Maven Plugin* provides Maven users with an easy way to compile their applications
-down to optimized native Windows, OS X, or Linux executables with [Excelsior JET](http://excelsiorjet.com).
-
-```
-mvn jet:build -pl matheclipse-core
 ```
