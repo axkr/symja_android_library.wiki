@@ -64,7 +64,11 @@ contain the buit-in functions implementation
 
 ## What is the preferred Java code formatter?
 
-* the [Google Java Formatter](https://github.com/google/google-java-format), which reformats Java source code to comply with Google Java Style, is used for formatting Java source codes. 
+* The [Google Java Formatter](https://github.com/google/google-java-format), which reformats Java source code to comply with Google Java Style, is used for formatting Java source codes.
+
+* Equivalent Google Java Style Formatter configurations for [Eclipse](https://raw.githubusercontent.com/google/styleguide/gh-pages/eclipse-java-google-style.xml) and [Intellij](https://raw.githubusercontent.com/google/styleguide/gh-pages/intellij-java-google-style.xml) are also available and can be imported into the corresponding IDE.
+
+  * In Eclipse you can import the downloaded configuration via Window -> Preferences -> Java -> Code Style -> Formatter -> Click on `Import...` and select the downloaded configuration file.
 
 ***
 
