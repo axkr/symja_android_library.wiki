@@ -62,6 +62,27 @@ contain the buit-in functions implementation
 
 ***
 
+## How can I prepare an IDE to work on Symja source code?
+
+1. Select and install an IDE of your choice and create a new workspace for Symja.
+
+  * If you want to work with Eclipse the package `Eclipse IDE for Java Developers` provides everything you need.
+  * If you prefer another package make sure you have Eclipse JDT and the Eclipse Maven integration ([m2e](https://www.eclipse.org/m2e/index.html)) installed.
+
+2. Clone the repository you want to work with to your computer and add it to your IDE.
+
+  * It is recommended to create a fork and clone your fork if you want to contribute to Symja, but it is also possible to clone this repository directly.
+  * If you are not yet familiar with the usual github work flow for contributions, consider to read this [GitHub articel](https://guides.github.com/activities/forking/).
+
+3. Import all Maven modules in your Symja clone to your IDE.
+
+* In Eclipse it is recommended to do this via File -> Import... -> Git -> Projects from Git (with smart import) -> Click `Next` -> Existing local repository -> select your local Symja clone and click `Next`. -> Select all folders except for the root folder.
+* In Eclipse it is additionally recommended to enable automatic Maven project configuration via Window -> Preferences -> Maven -> Automatically update Maven project configuration (which is currently an experimental feature of m2e). Additionally you could consider to enable automatic download of artifact sources and java-doc.
+If you don't want to enable automatic project configuration update, you have to trigger the project configuration update manually via right click on the project -> Maven -> Update Project ...
+
+
+***
+
 ## What is the preferred Java code formatter?
 
 * The [Google Java Formatter](https://github.com/google/google-java-format), which reformats Java source code to comply with Google Java Style, is used for formatting Java source codes.
