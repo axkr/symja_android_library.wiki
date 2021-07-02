@@ -93,7 +93,7 @@ If you don't want to enable automatic project configuration update, you have to 
 
 ***
 
-## How can I build Symja locally on my computer
+## How can I build Symja locally on my computer?
 
 * On the command line run the following Maven command from the root of this git repository's local clone:
 `mvn clean verify -f symja_android_library`
