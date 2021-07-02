@@ -93,9 +93,14 @@ If you don't want to enable automatic project configuration update, you have to 
 
 ***
 
-## How can I generate the Javadoc files with Maven?
+## How can I build Symja locally on my computer
 
-* use the command line and run the Maven command `mvn clean javadoc:javadoc`
+* On the command line run the following Maven command from the root of this git repository's local clone:
+`mvn clean verify -f symja_android_library`
+
+  * In Eclipse you can just run the `symja--build` launch-configuration
+
+This compiles all Symja modules, executes all tests and builds all jars including runtime, source and java-doc jars.
 
 ***
 
