@@ -1,0 +1,12 @@
+
+WORK-IN-PROGRESS
+
+The [SymjaBot](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-discord/src/main/java/org/matheclipse/discord/SymjaBot.java) app can be used as a [Discord bot](https://discord.com/developers/applications).
+
+You can discuss the SymjaBot functions in the [Symja Discord server](https://discord.gg/tYknzr2qam)
+
+To run the bot your Discord bot token has to be set as first argument:
+
+```
+"%JAVA_HOME%\bin\java" -Dfile.encoding=UTF-8 -classpath "lib/*" org.matheclipse.discord.SymjaBot YOUR-TOKEN-HERE
+```
