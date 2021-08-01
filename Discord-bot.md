@@ -5,6 +5,11 @@ The [SymjaBot](https://github.com/axkr/symja_android_library/blob/master/symja_a
 
 You can discuss the SymjaBot functions in the [Symja Discord server](https://discord.gg/tYknzr2qam)
 
+Use 
+- `!>>expression` to calculate the expression symbolically
+- `!~~expression`to calculate the expression numerically
+- `!>>?FunctionName` to print the help for the `FunctionName`.
+
 <img src="https://raw.githubusercontent.com/axkr/symja_android_library/master/screenshots/symjabot_testing.png" width="75%"></img> 
 
 To run the bot your Discord bot token has to be set as first argument:
