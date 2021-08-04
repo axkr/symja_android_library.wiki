@@ -45,17 +45,17 @@ mvn clean install
 With the following command you can run the [Symja console](Console-usage) from the command line
 
 ```
-mvn exec:java -pl matheclipse-core
+mvn exec:java -pl matheclipse-io
 ```
  
 With the following command you can run a [Symja console with a Mathematica-compatible syntax](MMA-console-usage) and function names
 
 ```
-mvn exec:java@mma -pl matheclipse-core 
+mvn exec:java@mma -pl matheclipse-io 
 ```
 
 With the following command you can build a fat jar which contains all needed classes
 
 ```
-mvn assembly:single -pl matheclipse-core
+mvn assembly:single -pl matheclipse-io
 ```
