@@ -72,7 +72,7 @@ contain the buit-in functions implementation
 2. Clone the repository you want to work with to your computer and add it to your IDE.
 
   * It is recommended to create a fork and clone your fork if you want to contribute to Symja, but it is also possible to clone this repository directly.
-  * If you are not yet familiar with the usual github work flow for contributions, consider to read this [GitHub articel](https://guides.github.com/activities/forking/).
+  * If you are not yet familiar with the usual github work flow for contributions, consider to read this [GitHub article](https://guides.github.com/activities/forking/).
 
 3. Import all Maven modules in your Symja clone to your IDE.
 
