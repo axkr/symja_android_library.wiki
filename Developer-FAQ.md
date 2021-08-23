@@ -67,7 +67,7 @@ contain the buit-in functions implementation
 1. Select and install an IDE of your choice and create a new workspace for Symja.
 
   * If you want to work with Eclipse the package `Eclipse IDE for Java Developers` provides everything you need.
-  * If you prefer another package make sure you have Eclipse JDT and the Eclipse Maven integration ([m2e](https://www.eclipse.org/m2e/index.html)) installed.
+  * If you prefer another Eclipse package make sure you have Eclipse JDT and the Eclipse Maven integration ([m2e](https://www.eclipse.org/m2e/index.html)) installed.
 
 2. Clone the repository you want to work with to your computer and add it to your IDE.
 
