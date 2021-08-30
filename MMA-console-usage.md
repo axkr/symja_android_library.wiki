@@ -51,11 +51,13 @@ Out[3]= 81
 >> 
 ```
 
+Other examples for using or programming packages can be found [here](https://github.com/axkr/symja_android_library/wiki/context)
+
 There are additional arguments to run MMAConsole and get the result back to the caller
 *  `-c` or `-code` <command>                       run the command
 *  `-f` or `-function` <function> -args arg1 arg2  run the function
 
-See the [MMAConsole JUnit tests](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/core/system/MMAConsoleTestSingleRun.java) for examples.
+See the [MMAConsole JUnit tests](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/io/system/MMAConsoleTestSingleRun.java) for examples.
 
 ***
 
