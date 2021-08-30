@@ -57,8 +57,6 @@ There are additional arguments to run MMAConsole and get the result back to the 
 *  `-c` or `-code` <command>                       run the command
 *  `-f` or `-function` <function> -args arg1 arg2  run the function
 
-See the [MMAConsole JUnit tests](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/test/java/org/matheclipse/io/system/MMAConsoleTestSingleRun.java) for examples.
-
 ***
 
 ### Examples
