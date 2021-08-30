@@ -39,7 +39,7 @@ You can load a package with the `Get[]` function like this:
 Get["./data/test.m"]
 ```
 
-and call for example the `f[]` or `g[]` functions:
+and call for example the `f[]` or `g[]` functions defined in `test.m`:
 
 ```mma
 >> f[2]
