@@ -6,7 +6,7 @@ An API is available through the [SymjaServer.java](https://github.com/axkr/symja
 
 ### Installation
 
-Make sure the Oracle Java 8 development kit (JDK8) is installed. At a terminal you can type `java -version` to see if it is installed. 
+Make sure a Java 11 runtime (JRE 11) is installed. At a terminal you can type `java -version` to see if it is installed. 
 
 If not, head to the [Oracle JDK8 download page](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and follow the installation instructions.
 
