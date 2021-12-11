@@ -23,6 +23,7 @@
     * [Type Hierarchy](./Class-hierarchy)
     * [Parser](./Parser) 
     * [Add new function](./Functions-preprocessor)
+    * [Pattern matching](./Pattern-matching)
     * [Rule preprocessor](./Rule-preprocessor)
   * [Porting Rubi](./Porting-Rubi-Integration-rules-to-Symja)
    
