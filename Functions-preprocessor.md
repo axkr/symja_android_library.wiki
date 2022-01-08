@@ -23,8 +23,24 @@ If the `AST2Expr` definitions have changed these two programs can generate new s
 * the [BuiltinGenerator.java](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/tools/src/main/java/org/matheclipse/core/preprocessor/BuiltinGenerator.java) program is used to generate the predefined `IBuiltInSymbol`'s in file [org.matheclipse.core.expression.F](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/expression/F.java)
 
 ### Implementing new functions
+ 
+The built-in Symja constants are implemented in the file:
+* [org.matheclipse.core.builtin.ConstantDefinitions](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/builtin/ConstantDefinitions.java)
 
-A new function is implemented in the package [org.matheclipse.core.builtin](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/builtin)
+The built-in Symja functions are implemented in the packages:
+* [org.matheclipse.core.builtin](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/builtin)
+* [org.matheclipse.core.reflection.system](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/reflection/system)
+
+System built-in functions must implement the interface `IFunctionEvaluator` and are evaluated according to the assigned function symbol attributes defined in the `IFunctionEvaluator#setUp()` method (only very special built-in functions must implement the interface `ICoreFunctionEvaluator` and evaluate their arguments in a non standard way).
+
+A lot of the system functions have associated pattern matching rule files in the folders:
+* [symja_android_library/rules](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/rules)
+* [symja_android_library/rules](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/rule_sets)
+
+These rules are converted by the class [org.matheclipse.core.preprocessor.RulePreprocessor](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/tools/src/main/java/org/matheclipse/core/preprocessor/RulePreprocessor.java)
+into the package [org.matheclipse.core.reflection.system.rules](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/reflection/system/rules)
+
+A new  built-in Symja function name should be added to `org.matheclipse.core.convert.AST2Expr#FUNCTION_STRINGS` `String[]` array, with a leading upper case character in its name.
 
 A typical "template" for an example built-in function `MyFunction` is implemented like this. The evaluation of `MyFunction({a,b,c})` should return the first argument `{a,b,c}` if the first argument is a list.
 
