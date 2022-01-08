@@ -3,6 +3,7 @@
 - [Generate files](#generate-files)
 - [Implementing new functions](#implementing-new-functions)
 - [Integrating your own Java library with the WXF format](#integrating-your-own-java-library-with-the-wxf-format)
+- [Example evaluating partial derivative function](#example-evaluating-partial-derivative-unction)
 
 ### Add new identifiers in AST2Expr
 
@@ -108,6 +109,48 @@ It must be initialized in the [F.class](https://github.com/axkr/symja_android_li
 ```
 
 Now the evaluation of `MyFunction({a,b,c})` returns the first argument `{a,b,c}`. And the evaluation of `MyFunction(test)` returns unevaluated as `MyFunction(test)`.
+
+### Example evaluating partial derivative function
+
+In the following section the evaluation and implementation of the partial derivative function is described.
+
+Example usage:
+
+```java
+>> D(sin(x)^3 + x, x)
+1+3*Sin(x)^2*Cos(x)
+```
+
+To see the intermediate evaluation steps you can use the `Trace( )` function
+
+```java
+>> Trace(D(sin(x)^3 + x, x)) 
+```
+
+Internally the `D(<expression>, x)` function uses the `Derivative( )` function. Both function names are defined in 
+
+* [org.matheclipse.core.convert.AST2Expr#FUNCTION_STRINGS](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/convert/AST2Expr.java)
+
+
+Both of these built-in functions are defined in the `org.matheclipse.core.reflection.system` package:
+
+* [org.matheclipse.core.reflection.system.Derivative](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/reflection/system/Derivative.java)
+* [org.matheclipse.core.reflection.system.D](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/reflection/system/D.java)
+
+
+The [Derivative( ) rules](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/rules/DerivativeRules.m) are converted by the class [org.matheclipse.core.preprocessor.RulePreprocessor](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/tools/src/main/java/org/matheclipse/core/preprocessor/RulePreprocessor.java)
+into the rules java file [org.matheclipse.core.reflection.system.rules.DerivativeRules](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/reflection/system/rules/DerivativeRules.java).
+
+To use these functions (or other built-in constants and functions) from within other java sources you can import 
+[org.matheclipse.core.expression.F](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/expression/F.java)
+
+For `D` and `Derivative` there are two static methods defined:
+
+```java
+public static IAST D(final IExpr a0, final IExpr a1)
+
+public static IAST Derivative(final IExpr... a)
+```
 
 
 ### Integrating your own Java library with the WXF format
