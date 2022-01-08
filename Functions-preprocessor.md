@@ -3,7 +3,7 @@
 - [Generate files](#generate-files)
 - [Implementing new functions](#implementing-new-functions)
 - [Integrating your own Java library with the WXF format](#integrating-your-own-java-library-with-the-wxf-format)
-- [Example evaluating partial derivative function](#example-evaluating-partial-derivative-unction)
+- [Example evaluating partial derivative function](#example-evaluating-partial-derivative-function)
 
 ### Add new identifiers in AST2Expr
 
