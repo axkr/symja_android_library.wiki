@@ -9,6 +9,14 @@ Symja can be used as computer algebra system in a [REPL](https://en.wikipedia.or
 
 The diagram below shows the overall design of the Symja command line programs:
  
+```mermaid
+  graph RL;
+      Scanner-->|tokens|Parser;
+      Parser-->|AST-abstract syntax tree|Eval;
+      Eval-->Print; 
+```
+
+
 ![REPL image](img/repl.png)
  
 The first functional block, the `READ` phase, reads some text containing code and creates a [syntax tree with an internal representation](./Class-hierarchy) of the input program.
