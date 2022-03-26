@@ -8,7 +8,15 @@ Symja can be used as computer algebra system in a [REPL](https://en.wikipedia.or
 ### Read-Eval-Print-Loop
 
 The diagram below shows the overall design of the Symja command line programs:
- 
+
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
+
 ```mermaid
 flowchart LR
     Scanner-->|tokens|Parser
