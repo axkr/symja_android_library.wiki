@@ -11,12 +11,16 @@ The diagram below shows the overall design of the Symja command line programs:
 
 
 ```mermaid
-graph LR
+flowchart LR
+    Input-->|string|Scanner
+    subgraph Read
     Scanner-->|tokens|Parser
+    end
+    subgraph  Eval-Print
     Parser-->|AST-abstract syntax tree|Eval
     Eval-->Print
+    end
 ```
-
 
 ![REPL image](img/repl.png)
  
