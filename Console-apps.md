@@ -10,10 +10,10 @@ Symja can be used as computer algebra system in a [REPL](https://en.wikipedia.or
 The diagram below shows the overall design of the Symja command line programs:
  
 ```mermaid
-  graph RL;
-      Scanner-->|tokens|Parser;
-      Parser-->|AST-abstract syntax tree|Eval;
-      Eval-->Print; 
+flowchart RL;
+    Scanner-->|tokens|Parser;
+    Parser-->|AST-abstract syntax tree|Eval;
+    Eval-->Print; 
 ```
 
 
