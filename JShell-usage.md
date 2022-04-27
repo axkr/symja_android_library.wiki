@@ -7,9 +7,9 @@
 
 ## Installation
 
-Download the latest [Symja release](https://github.com/axkr/symja_android_library/releases) and unzip the files for example in  a sub-directory named  `/symja`
+Download the latest [Symja v2.0.0-apps release](https://github.com/axkr/symja_android_library/releases) and unzip the files for example in  a sub-directory named  `/symja`
 
-In this directory you can run the [symja-jshell.bat](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/symja-jshell.bat) batch file under Windows. Please adjust the `JAVA_HOME` path for your environment to a JDK installation greater equal than Java 9.
+In this directory you can run the [symja-jshell.bat](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/symja-jshell.bat) batch file under Windows. Please adjust the `JAVA_HOME` path for your environment to a JDK installation greater equal than Java 11.
  
 ```
   SET "JAVA_HOME=C:\Program Files\Java\jdk-11.0.12"
@@ -35,13 +35,13 @@ import static org.matheclipse.core.expression.F.*;
 After starting jshell you should see something like the following:
  
 ```
-C:\temp\symja>symja-jshell
+C:\symja>symja-jshell
 |  Welcome to JShell -- Version 11.0.12
 |  For an introduction type: /help intro
 jshell>
 ```
 
-You can now input specific JShell commands or Java Symja API code (referred as snippets). So let's start with a simple expression:
+You can now input specific JShell commands or Java Symja API code (referred to as snippets). So let's start with a simple expression:
 
 ```
 jshell> eval("1+1")
