@@ -173,6 +173,12 @@ jshell> eval("JavaForm(Sin(x)^2,Prefix->True)")
 $15 ==> F.Sqr(F.Sin(F.x))
 ```
 
+Plot a 3D function. This command will open a browser window which should display the plot and a button to refine the JavaScript output on [JSFiddle](https://jsfiddle.net/)
+
+```
+jshell> F.show(eval("Plot3D(Sin(x*y), {x,0, 5}, {y, 0, 5}, ColorFunction->\"Rainbow\")"))
+```
+
 If you're finished exit jshell with the `/exit` jshell command:
 
 ```
