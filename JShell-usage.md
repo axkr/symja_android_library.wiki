@@ -123,7 +123,7 @@ $12 ==> x+y
 Print the documentation for the `Im` function:
 
 ```
-jshell> usage(Im)  
+jshell> InputForm.of(usage(Im)) 
 $13 ==>
 ## Im
 
