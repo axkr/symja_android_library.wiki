@@ -139,6 +139,15 @@ Im(z)
 
 ```
 
+When you enter snippets, use the `<Tab>` key to automatically complete the `F.` function name. If the item can’t be determined from what was entered, then possible options are provided.
+ 
+```
+jshell> F.Arc<TAB>
+ArcCos      ArcCos(     ArcCosh     ArcCosh(    ArcCot      ArcCot(     ArcCoth     ArcCoth(    ArcCsc      ArcCsc(
+ArcCsch     ArcCsch(    ArcLength   ArcSec      ArcSec(     ArcSech     ArcSech(    ArcSin      ArcSin(     ArcSinh
+ArcSinh(    ArcTan      ArcTan(     ArcTanh     ArcTanh(
+```
+
 Evaluate expression from Java string input:
 
 ```
