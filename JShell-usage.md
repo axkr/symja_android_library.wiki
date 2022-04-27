@@ -16,7 +16,7 @@ You can run the [symja-jshell.bat](https://github.com/axkr/symja_android_library
   "%JAVA_HOME%\bin\jshell" --class-path "lib/*" --startup start-symja.jsh
 ```
   
-By running the `symja-jshell.bat` file a [start-symja.jsh](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/start-symja.jsh) default scripting file with some additional imports will be executed:
+By running the `symja-jshell.bat` file the [start-symja.jsh](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/start-symja.jsh) default JShell scripting file with some additional imports will be executed:
 
 ```
 ...
