@@ -7,7 +7,7 @@
 
 ## Installation
 
-Download the latest [Symja v2.0.0-apps release](https://github.com/axkr/symja_android_library/releases) and unzip the files for example in  a sub-directory named  `/symja`
+Download the latest [Symja v2.0.0-apps release](https://github.com/axkr/symja_android_library/releases) and unzip the files for example in  a sub-directory named  `/symja`. Install the files [start-symja.jsh](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/start-symja.jsh) and [symja-jshell.bat](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/symja-jshell.bat)also in this directory.
 
 In this directory you can run the [symja-jshell.bat](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/symja-jshell.bat) batch file under Windows. Please adjust the `JAVA_HOME` path for your environment to a JDK installation greater equal than Java 11.
  
