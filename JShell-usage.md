@@ -155,6 +155,13 @@ jshell> eval("D(Sin(x),x)")
 $14 ==> Cos(x)
 ```
 
+Convert string expressions into a Symja Java form:
+
+```
+jshell> eval("JavaForm(Sin(x)^2,Prefix->True)")
+$15 ==> F.Sqr(F.Sin(F.x))
+```
+
 If you're finished exit jshell with the `/exit` jshell command:
 
 ```
