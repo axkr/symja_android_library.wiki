@@ -139,7 +139,7 @@ Im(z)
 
 ```
 
-When you enter snippets, use the `<Tab>` key to automatically complete the `F.` function name. If the function name can’t be determined from what was entered, then possible options are provided.
+When you enter snippets, use the `<Tab>` key to automatically complete the `F.` function name. If the function name can’t be determined from what was entered, then possible symbol and function names are provided.
  
 ```
 jshell> F.Arc<TAB>
@@ -148,13 +148,16 @@ ArcCsch     ArcCsch(    ArcLength   ArcSec      ArcSec(     ArcSech     ArcSech(
 ArcSinh(    ArcTan      ArcTan(     ArcTanh     ArcTanh(
 ```
 
-If you only want to see the predefined identifiers, use the `<Tab>` key to automatically complete the `S.` symbol name. If the fsymbol name can’t be determined from what was entered, then possible options are provided.
+If you only want to see the predefined symbol names, use the `<Tab>` key to automatically complete the `S.` symbol name. If the symbol name can’t be determined from what was entered, then possible symbol names are provided.
 
 ```
-jshell> F.Arc<TAB>
-ArcCos      ArcCos(     ArcCosh     ArcCosh(    ArcCot      ArcCot(     ArcCoth     ArcCoth(    ArcCsc      ArcCsc(
-ArcCsch     ArcCsch(    ArcLength   ArcSec      ArcSec(     ArcSech     ArcSech(    ArcSin      ArcSin(     ArcSinh
-ArcSinh(    ArcTan      ArcTan(     ArcTanh     ArcTanh(
+jshell> S.Int
+Integer                   IntegerDigits             IntegerExponent           IntegerLength
+IntegerName               IntegerPart               IntegerPartitions         IntegerQ
+Integers                  Integrate                 InterpolatingFunction     InterpolatingPolynomial
+Interpolation             InterquartileRange        Interrupt                 IntersectingQ
+Intersection              Interval                  IntervalIntersection      IntervalMemberQ
+IntervalUnion
 ```
 Evaluate expression from Java string input:
 
