@@ -1,6 +1,6 @@
 ## Symbolic math scripting with JShell
 
-[JShell](https://docs.oracle.com/javase/10/tools/jshell.htm) is a Read-Evaluate-Print-Loop (REPL), a command line tool that allows you to enter Java statements (simple statements, compound statements, or even full methods and classes), evaluate them, and print the result. We'll go through an example that will show you how to use JShell to explore the [Symja computer algebra library](https://github.com/axkr/symja_android_library).
+[JShell](https://docs.oracle.com/en/java/javase/11/jshell/) is a Read-Evaluate-Print-Loop (REPL), a command line tool that allows you to enter Java statements (simple statements, compound statements, or even full methods and classes), evaluate them, and print the result. We'll go through an example that will show you how to use JShell to explore the [Symja computer algebra library](https://github.com/axkr/symja_android_library).
 
 - [Installation](#installation)
 - [Example shell interactions](#example-shell-interactions)  
@@ -10,9 +10,9 @@
 Download the latest [Symja release](https://github.com/axkr/symja_android_library/releases) and unzip the files for example in  a sub-directory named  `/symja`
 
 In this directory you can run the [symja-jshell.bat](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/symja-jshell.bat) batch file under Windows. Please adjust the `JAVA_HOME` path for your environment to a JDK installation greater equal than Java 9.
-
+ 
 ```
-  SET "JAVA_HOME=C:\Program Files\Java\jdk-10.0.1"
+  SET "JAVA_HOME=C:\Program Files\Java\jdk-11.0.12"
   "%JAVA_HOME%\bin\jshell" --class-path "lib/*" --startup start-symja.jsh
 ```
   
