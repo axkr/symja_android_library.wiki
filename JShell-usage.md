@@ -36,7 +36,7 @@ After starting jshell you should see something like the following:
  
 ```
 C:\temp\symja>symja-jshell
-|  Welcome to JShell -- Version 10.0.1
+|  Welcome to JShell -- Version 11.0.12
 |  For an introduction type: /help intro
 jshell>
 ```
