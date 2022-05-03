@@ -13,7 +13,7 @@
   * [Android BETA Test](./BETA-tests)
   * [Tutorial](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/doc/index.md)
   * [Functions by category](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/98-function-by-category.md)
-     * [Package progamming](./context) 
+     * [Package programming](./context) 
      * [WXF Format](./wxf-format)
   * [Developer FAQ](./Developer-FAQ) 
   * [Maven](./Maven-usage)
