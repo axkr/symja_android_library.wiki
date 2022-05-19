@@ -55,7 +55,7 @@ jshell> D.of(Sin(x),x)
 $2 ==> Cos(x)
 ```
 
-Integration of `Sin(x)*Cos()`:
+Integration of $\sin(x)*\cos(x)$:
 
 ```
 jshell> Integrate.of(Times(Sin(x),Cos(x)),x)
