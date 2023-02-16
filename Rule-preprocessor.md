@@ -8,7 +8,7 @@ The [RulePreprocessor.java](https://github.com/axkr/symja_android_library/blob/m
 For example for the Cos function the rules can be added like this:
 
 ```
-...
+...java
       import org.matheclipse.core.reflection.system.rules.CosRules;
 ...
 
@@ -37,14 +37,15 @@ With the [ExprPreprocessor.java](https://github.com/axkr/symja_android_library/b
 In the example from the [TrigToExp ](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/reflection/system/TrigToExp.java) 
 function the Symja expression `2/(E^x-E^(-x))` 
 
-```
+```java
  MATCHER.caseOf(Csch(x_), //
   		x -> // [$ 2/(E^x-E^(-x)) $]
  		F.Null); // $$);
 ```
 
 will be converted into the Symja Java source code
-```
+
+```java
  MATCHER.caseOf(Csch(x_), //
   		x -> // [$ 2/(E^x-E^(-x)) $]
  		F.Times(F.C2, F.Power(F.Plus(F.Negate(F.Power(F.E, F.Negate(x))), F.Power(F.E, x)), -1))); // $$);
@@ -56,6 +57,6 @@ will be converted into the Symja Java source code
 
 After running the `ExprPreprocessor` you can use the Eclipse menu "Copy qualified name" for the file which you would like to convert. Input the qualified Java file name for converting the expressions into Java source and refresh the file in the Eclipse editor.
 
-```
+```java
 ▶ /java_codegen/src/main/java/org/matheclipse/core/reflection/system/TrigToExp.java
 ```
