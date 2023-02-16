@@ -46,7 +46,7 @@ A new  built-in Symja function name should be added to `org.matheclipse.core.con
 
 A typical "template" for an example built-in function `MyFunction` is implemented like this. The evaluation of `MyFunction({a,b,c})` should return the first argument `{a,b,c}` if the first argument is a list.
 
-```
+```java
 package org.matheclipse.core.builtin;
 
 import org.matheclipse.core.eval.EvalEngine;
@@ -89,7 +89,7 @@ public class UserFunctions {
 
 It must be initialized in the [F.class](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/expression/F.java) static block:
 
-```
+```java
 ...
 
 	static {
