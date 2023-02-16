@@ -74,11 +74,11 @@ As `ISymbol` object we use the predefined `F.x` symbol.
 
 By doing a static import we can avoid the `F.` prefix in the method calls
 
-```
+```java
 import static org.matheclipse.core.expression.F.*;
 ```
 
-```
+```java
 public class CalculusExample {
 	public static void main(String[] args) {
 		try { 
@@ -118,7 +118,7 @@ You can define other Symja objects in (`org.matheclipse.core.expression.F`) like
 
 With the `toJavaForm` method you can convert an expression to the internal Java form. 
 
-```
+```java
     String javaForm = util.toJavaForm("D(Sin(x)*Cos(x),x)");
     // prints: D(Times(Sin(x),Cos(x)),x)
     System.out.println(javaForm.toString());
@@ -128,21 +128,21 @@ With the `toJavaForm` method you can convert an expression to the internal Java 
 
 Symja provides a Matcher class for structural pattern-matching. It is enabled by adding the following import to our application:
 
-```
+```java
 import org.matheclipse.core.patternmatching.Matcher;
 import static org.matheclipse.core.expression.F.*;
 ```
 
 You can create a new `Matcher` like this:
 
-```
+```java
 		final Matcher matcher = new Matcher();
 ```
 
 With the `caseof` method you can add the pattern-matching rules. In this example we add rules to convert trigonometric functions into their exponential forms.
 
 
-```
+```java
 		// I/(2*E^(I*x))-1/2*I*E^(I*x)
 		matcher.caseOf(Sin(x_), //
 				x -> Subtract(Times(C1D2, CI, Power(E, Times(CNI, x))), Times(C1D2, CI, Power(E, Times(CI, x)))));
@@ -198,7 +198,7 @@ With the `caseof` method you can add the pattern-matching rules. In this example
 
 The matcher's `apply` method can be used to transform a trigonometric function input into it's exponential form:
 
-```
+```java
 			ExprEvaluator util = new ExprEvaluator();
 			IExpr input = util.eval("Sin(a)");
 
@@ -211,7 +211,7 @@ The matcher's `apply` method can be used to transform a trigonometric function i
 
 If the trigonometric functions occur as subexpressions, the matcher's `replaceAll` method can be used to transform the trigonometric subexpressions into it's exponential form:
 
-```
+```java
 			input = util.eval("Cos(x)^2+Sinh(x)^3");
 
 			result = matcher.replaceAll(input);
