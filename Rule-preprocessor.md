@@ -7,8 +7,8 @@ The [RulePreprocessor.java](https://github.com/axkr/symja_android_library/blob/m
 
 For example for the Cos function the rules can be added like this:
 
-```
-...java
+```java
+...
       import org.matheclipse.core.reflection.system.rules.CosRules;
 ...
 
