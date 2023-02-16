@@ -18,7 +18,7 @@ You can run the [symja-jshell.bat](https://github.com/axkr/symja_android_library
   
 By running the `symja-jshell.bat` file the [start-symja.jsh](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/start-symja.jsh) default JShell scripting file with some additional imports will be executed:
 
-```
+```java
 ...
 import org.matheclipse.core.expression.*;
 import org.matheclipse.core.eval.*;
@@ -34,7 +34,7 @@ import static org.matheclipse.core.expression.F.*;
 
 After starting jshell you should see something like the following:
  
-```
+```java
 C:\symja>symja-jshell
 |  Welcome to JShell -- Version 11.0.12
 |  For an introduction type: /help intro
@@ -43,49 +43,49 @@ jshell>
 
 You can now input specific JShell commands or Java Symja API code (referred to as snippets). So let's start with a simple expression:
 
-```
+```java
 jshell> eval("1+1")
 $1 ==> 2
 ```
 
 With this snippet you can evaluate a partial derivative:
 
-```
+```java
 jshell> D.of(Sin(x),x)  
 $2 ==> Cos(x)
 ```
 
 Integration of $\sin(x)*\cos(x)$:
 
-```
+```java
 jshell> Integrate.of(Times(Sin(x),Cos(x)),x)
 $3 ==> -Cos(x)^2/2
 ```
 
 Determine the factors of the integer `324` (use `ZZ` to define integers; `QQ` to define rational numbers and `CC` to define exact complex numbers):
 
-```
+```java
 jshell> FactorInteger.of(ZZ(324))
 $4 ==> {{2,2},{3,4}}
 ```
 
 Print the Horner form of the expression `(x+y)^3`:
 
-```
+```java
 jshell> HornerForm.of(Expand(Power(Plus(x,y),C3)))
 $5 ==> x*(x*(x+3*y)+3*y^2)+y^3
 ```
 
 Print the TeX form of the expression `Sum( f(n), {n, 1, m})`:
 
-```
+```java
 jshell> TeXForm.of(Sum(unary(f,n),List(n,C1,m)))
 $6 ==> \sum_{n = 1}^{m} {f(n)}
 ```
 
 Print the internal rules used for the `ArcTan` function
 
-```
+```java
 jshell> Definition.of(ArcTan)
 $7 ==> Attributes(ArcTan)={Listable,NumericFunction}
 ArcTan(Sqrt(5-2*Sqrt(5)))=Pi/5
@@ -98,14 +98,14 @@ ArcTan(Infinity)=Pi/2
 
 Evaluate `ArcTan(1,1)`
 
-```
+```java
 jshell> ArcTan.of(C1,C1)
 $8 ==> Pi/4
 ```
 
 Define a symbolic variable `xx` and assign `x+y`
 
-```
+```java
 jshell> ISymbol xx=Dummy("xx")
 xx ==> xx
 
@@ -122,7 +122,7 @@ $12 ==> x+y
 
 Print the documentation for the `Im` function:
 
-```
+```java
 jshell> InputForm.of(usage(Im)) 
 $13 ==>
 ## Im
@@ -141,7 +141,7 @@ Im(z)
 
 When you enter snippets, use the `<Tab>` key to automatically complete the `F.` function name. If the function name can’t be determined from what was entered, then possible symbol and function names are provided.
  
-```
+```java
 jshell> F.Arc<TAB>
 ArcCos      ArcCos(     ArcCosh     ArcCosh(    ArcCot      ArcCot(     ArcCoth     ArcCoth(    ArcCsc      ArcCsc(
 ArcCsch     ArcCsch(    ArcLength   ArcSec      ArcSec(     ArcSech     ArcSech(    ArcSin      ArcSin(     ArcSinh
@@ -150,7 +150,7 @@ ArcSinh(    ArcTan      ArcTan(     ArcTanh     ArcTanh(
 
 If you only want to see the predefined symbol names, use the `<Tab>` key to automatically complete the `S.` symbol name. If the symbol name can’t be determined from what was entered, then possible symbol names are provided.
 
-```
+```java
 jshell> S.Int
 Integer                   IntegerDigits             IntegerExponent           IntegerLength
 IntegerName               IntegerPart               IntegerPartitions         IntegerQ
@@ -161,27 +161,27 @@ IntervalUnion
 ```
 Evaluate expression from Java string input:
 
-```
+```java
 jshell> eval("D(Sin(x),x)")
 $14 ==> Cos(x)
 ```
 
 Convert string expressions into a Symja Java form:
 
-```
+```java
 jshell> eval("JavaForm(Sin(x)^2,Prefix->True)")
 $15 ==> F.Sqr(F.Sin(F.x))
 ```
 
 Plot a 3D function. This command will open a browser window which should display the plot and a button to refine the JavaScript output on [JSFiddle](https://jsfiddle.net/)
 
-```
+```java
 jshell> F.show(eval("Plot3D(Sin(x*y), {x,0, 5}, {y, 0, 5}, ColorFunction->\"Rainbow\")"))
 ```
 
 If you're finished exit jshell with the `/exit` jshell command:
 
-```
+```java
 jshell> /exit
 |  Goodbye 
 ```
