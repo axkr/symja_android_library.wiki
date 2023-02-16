@@ -18,7 +18,7 @@ If an input expression couldn't be scanned or parsed the scanner or parser metho
 
 The following snippet creates the common Symja syntax parser and returns an `IExpr` [[Class-hierarchy]]
 
-```
+```java
 ...
 		final ExprParser parser = new ExprParser(EvalEngine.get(), ExprParserFactory.RELAXED_STYLE_FACTORY, true);
 		IExpr expression = parser.parse("string-expression");
@@ -27,14 +27,14 @@ The following snippet creates the common Symja syntax parser and returns an `IEx
 
 This snippet creates a Mathematica syntax parser and returns an `IExpr` [[Class-hierarchy]]
 
-```
+```java
 ...
 	static {
 		Config.PARSER_USE_LOWERCASE_SYMBOLS = true;
 	}
 ...
 
-...
+...java
 		final ExprParser parser = new ExprParser(EvalEngine.get(), ExprParserFactory.MMA_STYLE_FACTORY, false);
 		IExpr expression = parser.parse("string-expression");
 ...
@@ -47,7 +47,7 @@ The parser transforms a string into instances of the [ASTNode](https://github.co
 
 The following snippet creates the common Symja syntax parser and returns an `ASTNode` instance:
 
-```
+```java
 ...
 		try {
 			Parser p = new Parser(ASTNodeFactory.RELAXED_STYLE_FACTORY, false);
@@ -63,7 +63,7 @@ The JUnit test classes can be found in the file [ParserTestCase.java](https://gi
 
 This snippet creates a Mathematica syntax parser and returns an `ASTNode` instance:
 
-```
+```java
 ...		
 		try {
 			Parser p = new Parser(ASTNodeFactory.MMA_STYLE_FACTORY, true);
@@ -80,7 +80,7 @@ The JUnit test classes can be found in the file [RelaxedParserTestCase.java](htt
 If necessary an `ASTNode` can be transformed to an `IExpr` with the [AST2Expr](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/convert/AST2Expr.java) class.
 
 
-```
+```java
 ...		
 		ASTNode node = .....
 		IExpr expr = new AST2Expr(EvalEngine.get()).convert(node); 
