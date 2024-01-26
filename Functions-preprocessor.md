@@ -37,7 +37,7 @@ System built-in functions must implement the interface `IFunctionEvaluator` and 
 
 A lot of the system functions have associated pattern matching rule files in the folders:
 * [symja_android_library/rules](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/rules)
-* [symja_android_library/rules](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/rule_sets)
+* [symja_android_library/rule_sets](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/rule_sets)
 
 These rules are converted by the class [org.matheclipse.core.preprocessor.RulePreprocessor](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/tools/src/main/java/org/matheclipse/core/preprocessor/RulePreprocessor.java)
 into the package [org.matheclipse.core.reflection.system.rules](https://github.com/axkr/symja_android_library/tree/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/core/reflection/system/rules)
