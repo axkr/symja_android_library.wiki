@@ -1,3 +1,5 @@
+## Scanning the input string
+
 The first step in the Symja [interpreter](https://en.wikipedia.org/wiki/Interpreter_(computing)) is scanning the input string. The scanner takes in raw source code as a series of characters and produce the tokens that are used in the [parsers](https://en.wikipedia.org/wiki/Parsing) in the next steps.
 
 The scanner can be found in the class:
@@ -14,7 +16,7 @@ The two parsers can be found in the classes:
 If an input expression couldn't be scanned or parsed the scanner or parser methods throw a SyntaxError:
 * org.matheclipse.parser.client.SyntaxError - syntax errors must be catched by the caller. The method `SyntaxError#getMessage()` can be used to print the sytax error.
 
-### ExprParser (package org.matheclipse.core.parser)
+## ExprParser (package org.matheclipse.core.parser)
 
 The following snippet creates the common Symja syntax parser and returns an `IExpr` [[Class-hierarchy]]
 
@@ -40,7 +42,7 @@ This snippet creates a Mathematica syntax parser and returns an `IExpr` [[Class-
 ...
 ```
 
-### Parser (package org.matheclipse.parser.client)
+## Parser (package org.matheclipse.parser.client)
 
 This parser doesn't depend on an `EvalEngine` instance and can be used in clients to avoid the dependency to the complete Symja libraries by using only the package `org.matheclipse.parser.client`. 
 The parser transforms a string into instances of the [ASTNode](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/matheclipse-core/src/main/java/org/matheclipse/parser/client/ast/ASTNode.java) base class.
