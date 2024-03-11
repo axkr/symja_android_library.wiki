@@ -59,3 +59,8 @@ With the following command you can build a fat jar which contains all needed cla
 ```
 mvn assembly:single -pl matheclipse-io
 ```
+
+You can create the dependency tree of the Mevn modules with the command 
+```
+mvn dependency:tree
+```
