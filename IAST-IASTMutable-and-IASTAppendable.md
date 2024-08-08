@@ -38,7 +38,7 @@ Here is an example of how to create and append to an `IASTAppendable` object:
 ```java
 IASTAppendable function = F.PlusAlloc(8);
 function.append(F.x);
-function .append(F.y);
+function.append(F.y);
 ```
 
 In this example, `F.PlusAlloc(8)` creates an `IASTAppendable` object with `Plus` as the head of the function and memory allocated for 8 arguments. The append method is then used to add `x` and `y` to the list, so the expression becomes `x + y`.
