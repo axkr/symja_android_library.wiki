@@ -29,7 +29,7 @@ function.set(1, F.z);
 
 In this example, `F.Times(F.x, F.y)` creates an `IASTMutable` object that represents the expression `x * y`. The set method is then used to change the first element of the list to z, so the expression becomes `z * y`.
 
-###IASTAppendable
+### IASTAppendable
 
 `IASTAppendable` is another sub-interface of `IAST` that represents a function-list of `IExpr` elements to which new elements can be appended.
 
