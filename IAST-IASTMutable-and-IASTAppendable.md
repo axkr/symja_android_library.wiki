@@ -11,7 +11,7 @@ IAST stands for "Abstract Syntax Tree" interface. It is an interface that repres
 Here is an example of how to create an `IAST` object:
 
 ```java
-IAST a = F.Plus(F.x, F.y);
+IAST function = F.Plus(F.x, F.y);
 ```
 
 In this example, `F.Plus(F.x, F.y)` creates an `IAST` object that represents the function expression `x + y`.
@@ -23,8 +23,8 @@ In this example, `F.Plus(F.x, F.y)` creates an `IAST` object that represents the
 Here is an example of how to create and modify an `IASTMutable` object:
 
 ```java
-IASTMutable a = F.Times(F.x, F.y);
-a.set(1, F.z);
+IASTMutable function = F.Times(F.x, F.y);
+function.set(1, F.z);
 ```
 
 In this example, `F.Times(F.x, F.y)` creates an `IASTMutable` object that represents the expression `x * y`. The set method is then used to change the first element of the list to z, so the expression becomes `z * y`.
@@ -36,9 +36,9 @@ In this example, `F.Times(F.x, F.y)` creates an `IASTMutable` object that repres
 Here is an example of how to create and append to an `IASTAppendable` object:
 
 ```java
-IASTAppendable a = F.PlusAlloc(8);
-a.append(F.x);
-a.append(F.y);
+IASTAppendable function = F.PlusAlloc(8);
+function.append(F.x);
+function .append(F.y);
 ```
 
 In this example, `F.PlusAlloc(8)` creates an `IASTAppendable` object with `Plus` as the head of the function and memory allocated for 8 arguments. The append method is then used to add `x` and `y` to the list, so the expression becomes `x + y`.
