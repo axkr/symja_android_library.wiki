@@ -21,6 +21,7 @@
   * [BeakerX / Jupyter Lab](./BeakerX-usage)
   * [Java library](./Java-usage)
     * [Type Hierarchy](./Class-hierarchy)
+    * [IAST IASTMutable and IASTAppendable](./IAST-IASTMutable-and-IASTAppendable)
     * [Parser](./Parser) 
     * [Add new function](./Functions-preprocessor)
     * [Pattern matching](./Pattern-matching)
