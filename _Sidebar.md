@@ -23,6 +23,7 @@
     * [Type Hierarchy](./Class-hierarchy)
     * [IAST IASTMutable and IASTAppendable](./IAST-IASTMutable-and-IASTAppendable)
     * [Parser](./Parser) 
+    * [EvalEngine](./EvalEngine) 
     * [Add new function](./Functions-preprocessor)
     * [Pattern matching](./Pattern-matching)
     * [Rule preprocessor](./Rule-preprocessor)
