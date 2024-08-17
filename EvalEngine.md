@@ -43,7 +43,7 @@ Search for a rule in `Head` that matches the expression.
 
 ## Applying Rule or Restoring Expression
 
-If a rule was found, apply it getting back an evaluated expression. If the expression is unchanged, restore it to its state before building a new expression.
+If a rule was found, apply it getting back an evaluated expression. If the expression is unchanged, return the special value `F.NIL`.
 
 ## Builtin-function application
 
