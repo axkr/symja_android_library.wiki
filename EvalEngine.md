@@ -67,6 +67,7 @@ Here is an example for the `DiagonalMatrix` primitive taken from the code
         ...
 
         ...
+        // the return value F.NIL has the special meaning "return unevaluated":
         return F.NIL;
     }
 
