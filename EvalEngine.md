@@ -8,15 +8,15 @@ Evaluate the [`head()`](https://github.com/axkr/symja_android_library/blob/maste
 
 Depending on the following attributes:
 
-- `HoldFirst`
-- `HoldAll`
-- `HoldRest`
-- `HoldAllComplete`
+- [`HoldFirst`](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/HoldFirst.md)
+- [`HoldAll`](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/HoldAll.md)
+- [`HoldRest`](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/HoldRest.md)
+- [`HoldAllComplete`](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/HoldAllComplete.md)
 
 various arguments are evaluated. However, arguments that have the form:
 
-- `Evaluate()`
-- `Unevaluated()`
+- [`Evaluate()`](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/Evaluate.md)
+- [`Unevaluated()`](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/Unevaluated.md)
 
 also specify which arguments are evaluated or not before rewriting and function application.
 
@@ -28,14 +28,14 @@ Construct a new expression using information from the head and the elements gath
 
 The substeps here are:
 
-- Attempt to flatten sequences in the expression unless the `SequenceHold` or `HoldAllComplete` attributes are set in the `Head`.
-- Change `Unevaluated(expr)` to `expr` but mark the expression as being _unevaluated_.
-- Flatten expressions involving nested functions if the `Flat` attribute was found in the `Head`.
-- Sort elements if the `Orderless` attribute was found in the `Head`.
+- Attempt to flatten sequences in the expression unless the [`SequenceHold`](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/SequenceHold.md) or [`HoldAllComplete`](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/HoldAllComplete.md) attributes are set in the `Head`.
+- Change [`Unevaluated(expr)`](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/Unevaluated.md) to `expr` but mark the expression as being _unevaluated_.
+- Flatten expressions involving nested functions if the [`Flat`](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/Flat.md) attribute was found in the [`Head`](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/Head.md).
+- Sort elements if the [`Orderless`](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/Orderless.md) attribute was found in the `Head`.
 
 ## Setting Up Thread Rewrite for Listable Functions
 
-Threading is needed when the head has the `Listable` attribute. The method `EvalAttributes.threadList()` rewrites the expression: `F({a,b,c,...})` as: `{F(a), F(b), F(c), ...}`.
+Threading is needed when the head has the [`Listable`](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/Listable.md) attribute. The method `EvalAttributes.threadList()` rewrites the expression: `F({a,b,c,...})` as: `{F(a), F(b), F(c), ...}`.
 
 ## Searching for a Rule in Head to Apply
 
