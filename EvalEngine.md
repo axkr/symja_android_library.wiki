@@ -57,7 +57,7 @@ These rules get created on loading the module containing a subclass of `IFunctio
 
 When writing a new builtin function, there is an `evaluate()` method.
 
-Here is an example for the `DiagonalMatrix` primitive taken from the code
+Here is an example for the [`DiagonalMatrix`](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/DiagonalMatrix.md) primitive taken from the code
 
 ```java
   private static class DiagonalMatrix extends AbstractFunctionEvaluator {
