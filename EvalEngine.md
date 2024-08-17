@@ -2,7 +2,7 @@ The `org.matheclipse.core.eval.EvalEngine` class in Symja is responsible for the
 
 ## The evaluation process:
 
-If the expression is a literal value, e.g. `Integer`, `String`, `ComplexNum`, etc. then leave it unchanged and return.
+If the expression is a literal value, e.g. `Integer`, `String`, `Complex`, etc. then leave it unchanged and return.
 
 Evaluate the `head()` of an expression and get its attributes.
 
