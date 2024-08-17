@@ -35,8 +35,10 @@ This snippet creates a Mathematica syntax parser and returns an `IExpr` [[Class-
       Config.PARSER_USE_LOWERCASE_SYMBOLS = true;
     }
 ...
+```
 
-...java
+```java
+...
     final ExprParser parser = new ExprParser(EvalEngine.get(), ExprParserFactory.MMA_STYLE_FACTORY, false);
     IExpr expression = parser.parse("string-expression");
 ...
