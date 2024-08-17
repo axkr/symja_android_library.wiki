@@ -4,7 +4,7 @@ The `org.matheclipse.core.eval.EvalEngine` class in Symja is responsible for the
 
 If the expression is a literal value, e.g. `Integer`, `String`, `Complex`, etc. then leave it unchanged and return.
 
-Evaluate the `head()` of an expression and get its attributes.
+Evaluate the [`head()`](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/functions/Head.md) of an expression and get its attributes.
 
 Depending on the following attributes:
 
