@@ -1,4 +1,78 @@
-The `EvalEngine` class in Symja is responsible for the evaluation of expressions. 
+The `org.matheclipse.core.eval.EvalEngine` class in Symja is responsible for the evaluation of expressions. The main methods for evaluating an expressions are `evaluate(final IExpr expr)` and `evaluateNIL(final IExpr expr)`.
+
+## The evaluation process:
+
+If the expression is a literal value, e.g. `Integer`, `String`, `ComplexNum`, etc. then leave it unchanged and return.
+
+Evaluate the `head()` of an expression and get its attributes.
+
+Depending on the following attributes:
+
+- `HoldFirst`
+- `HoldAll`
+- `HoldRest`
+- `HoldAllComplete`
+
+various arguments are evaluated. However, arguments that have the form:
+
+- `Evaluate()`
+- `Unevaluated()`
+
+also specify which arguments are evaluated or not before rewriting and function application.
+
+At the end of this, the internal variables `head, attributes` (from head), and elements (of the expression) are set.
+
+## Building a New Expression 
+
+Construct a new expression using information from the head and the elements gathered in the previous step.
+
+The substeps here are:
+
+- Attempt to flatten sequences in the expression unless the `SequenceHold` or `HoldAllComplete` attributes are set in the `Head`.
+- Change `Unevaluated(expr)` to `expr` but mark the expression as being _unevaluated_.
+- Flatten expressions involving nested functions if the `Flat` attribute was found in the `Head`.
+- Sort elements if the `Orderless` attribute was found in the `Head`.
+
+## Setting Up Thread Rewrite for Listable Functions
+
+Threading is needed when the head has the `Listable` attribute. The method `EvalAttributes.threadList()` rewrites the expression: `F({a,b,c,...})` as: `{F(a), F(b), F(c), ...}`.
+
+## Searching for a Rule in Head to Apply
+
+Search for a rule in `Head` that matches the expression.
+
+## Applying Rule or Restoring Expression
+
+If a rule was found, apply it getting back an evaluated expression. If the expression is unchanged, restore it to its state before building a new expression.
+
+## Builtin-function application
+
+For **builtin-function**s the first element (i.e. argument-0), often referred to as the "head" (or `Head()`) of an `IAST` (Symja's equivalent for function representation), is an `IBuiltInSymbol`.
+
+When there are other elements (arguments 1 to n), the expression is assumed to be a Symja function call, where the function name comes from the head. If this is a built-in function, like `Plus, Power, Times, ...` the Symja function name is the name of a Java class derived from `IFunctionEvaluator`. These Symja function-like classes are described in later sections.
+
+As described in the previous section, before invoking that Symja function, we need to check for a rewrite rule that applies to the Symja function call. If a rule is found, it will return the evaluated _right-hand-side_ of that rule.
+
+These rules get created on loading the module containing a subclass of `IFunctionEvaluator` implementing some Symja primitive function. The rules come from a file with the extension `*.m` which is translated to Java before the compile time.
+
+When writing a new builtin function, there is an `evaluate()` method.
+
+Here is an example for the `DiagonalMatrix` primitive taken from the code
+
+```java
+  private static class DiagonalMatrix extends AbstractFunctionEvaluator {
+
+    @Override
+    public IExpr evaluate(final IAST ast, EvalEngine engine) {
+        ...
+
+        ...
+        return F.NIL;
+    }
+  }
+```
+
+The `evaluate()` method above will get called when finding an `IAST` whose `Head` value is `DiagonalMatrix`.
 
 ## Thread Safety in EvalEngine
 
