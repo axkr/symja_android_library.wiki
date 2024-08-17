@@ -22,8 +22,8 @@ The following snippet creates the common Symja syntax parser and returns an `IEx
 
 ```java
 ...
-		final ExprParser parser = new ExprParser(EvalEngine.get(), ExprParserFactory.RELAXED_STYLE_FACTORY, true);
-		IExpr expression = parser.parse("string-expression");
+    final ExprParser parser = new ExprParser(EvalEngine.get(), ExprParserFactory.RELAXED_STYLE_FACTORY, true);
+    IExpr expression = parser.parse("string-expression");
 ...
 ```
 
@@ -31,14 +31,14 @@ This snippet creates a Mathematica syntax parser and returns an `IExpr` [[Class-
 
 ```java
 ...
-	static {
-		Config.PARSER_USE_LOWERCASE_SYMBOLS = true;
-	}
+    static {
+      Config.PARSER_USE_LOWERCASE_SYMBOLS = true;
+    }
 ...
 
 ...java
-		final ExprParser parser = new ExprParser(EvalEngine.get(), ExprParserFactory.MMA_STYLE_FACTORY, false);
-		IExpr expression = parser.parse("string-expression");
+    final ExprParser parser = new ExprParser(EvalEngine.get(), ExprParserFactory.MMA_STYLE_FACTORY, false);
+    IExpr expression = parser.parse("string-expression");
 ...
 ```
 
@@ -51,12 +51,12 @@ The following snippet creates the common Symja syntax parser and returns an `AST
 
 ```java
 ...
-		try {
-			Parser p = new Parser(ASTNodeFactory.RELAXED_STYLE_FACTORY, false);
-			ASTNode obj = p.parse("stringExpression");
-		} catch (Exception e) {
-			// handle syntax errors here 
-		}
+    try {
+      Parser p = new Parser(ASTNodeFactory.RELAXED_STYLE_FACTORY, false);
+      ASTNode obj = p.parse("stringExpression");
+    } catch (Exception e) {
+      // handle syntax errors here 
+    }
 ...
 ```
 
@@ -67,12 +67,12 @@ This snippet creates a Mathematica syntax parser and returns an `ASTNode` instan
 
 ```java
 ...		
-		try {
-			Parser p = new Parser(ASTNodeFactory.MMA_STYLE_FACTORY, true);
-			ASTNode obj = p.parse("stringExpression");
-		} catch (Exception e) {
-			// handle syntax errors here 
-		}
+    try {
+      Parser p = new Parser(ASTNodeFactory.MMA_STYLE_FACTORY, true);
+      ASTNode obj = p.parse("stringExpression");
+    } catch (Exception e) {
+      // handle syntax errors here 
+    }
 ...
 ```
 
@@ -84,7 +84,7 @@ If necessary an `ASTNode` can be transformed to an `IExpr` with the [AST2Expr](h
 
 ```java
 ...		
-		ASTNode node = .....
-		IExpr expr = new AST2Expr(EvalEngine.get()).convert(node); 
+    ASTNode node = .....
+    IExpr expr = new AST2Expr(EvalEngine.get()).convert(node); 
 ...
 ```
