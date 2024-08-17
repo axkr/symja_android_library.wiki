@@ -69,6 +69,19 @@ Here is an example for the `DiagonalMatrix` primitive taken from the code
         ...
         return F.NIL;
     }
+
+    @Override
+    public int[] expectedArgSize(IAST ast) {
+      // this function allows one or two arguments
+      return ARGS_1_2;
+    }
+
+    @Override
+    public void setUp(final ISymbol newSymbol) {
+      // if necessary set attributes here:
+      // newSymbol.setAttributes(ISymbol.FLAT | ISymbol.ONEIDENTITY);
+    }
+
   }
 ```
 
