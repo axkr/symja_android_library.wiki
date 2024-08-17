@@ -13,8 +13,8 @@ The two parsers can be found in the classes:
 * org.matheclipse.core.parser.ExprParser - which transforms  parsed math expressions directly into the `IExpr` [[Class-hierarchy]]
 * org.matheclipse.parser.client.Parser - a client side (frontend) parser (package `org.matheclipse.parser.client`) which can be used for example for RPC calls or in a [Google GWT](http://www.gwtproject.org/) environment
 
-If an input expression couldn't be scanned or parsed the scanner or parser methods throw a SyntaxError:
-* org.matheclipse.parser.client.SyntaxError - syntax errors must be catched by the caller. The method `SyntaxError#getMessage()` can be used to print the sytax error.
+If an input expression couldn't be scanned or parsed the scanner or parser methods throw a `SyntaxError` exception:
+* org.matheclipse.parser.client.SyntaxError - syntax errors must be catched by the caller. The method `SyntaxError#getMessage()` can be used to print the syntax error.
 
 ## ExprParser (package org.matheclipse.core.parser)
 
