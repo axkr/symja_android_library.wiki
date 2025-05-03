@@ -104,6 +104,23 @@ This compiles all Symja modules, executes all tests and builds all jars includin
 
 ***
 
-## How can the Maven dependencies be used with Gradle
+## How can the Maven dependencies be used with Gradle?
 
 * see for example ElasticSearch: https://stackoverflow.com/a/67210051/24819
+
+***
+
+## How can I disable the `Log4J2` logging?
+
+Create a `log4j2.properties` in the classpath of your app like this:
+
+```
+rootLogger = OFF, STDOUT
+ 
+appender.console.name = STDOUT
+appender.console.type = Console
+appender.console.layout.type = PatternLayout
+appender.console.layout.pattern = %msg%n  
+```
+
+See: https://www.baeldung.com/java-log4j2-config-with-prop-file
