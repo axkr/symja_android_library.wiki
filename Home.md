@@ -41,8 +41,8 @@ Start learning the Symja language with the [Tutorial](https://github.com/axkr/sy
 ### Demos
 
 * [Google Appengine web interface symjaweb.appspot.com](http://symjaweb.appspot.com/) - available as open source in this [Github repository](https://github.com/axkr/symja_web) 
-
-* [Android App Calculator N+ on Google play store](https://play.google.com/store/apps/details?id=com.duy.calculator.free) - available as open source in this [Github repository](https://github.com/tranleduy2000/ncalc) provides an **IDE mode** to calculate arbitrary Symja expressions.
+* Symja Android App basic example in this [Github repository](https://github.com/axkr/symja-example)
+* [Android App Calculator N+ on Google play store](https://play.google.com/store/apps/details?id=com.duy.calculator.free) - available as open source in this [Github repository](https://github.com/tranleduy2000/ncalc) (Public archive) provides an **IDE mode** to calculate arbitrary Symja expressions.
 
 ### Usage
 * [[Symja-browser-usage]] - use Symja in a web browser
