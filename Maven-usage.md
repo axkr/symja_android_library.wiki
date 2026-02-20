@@ -7,12 +7,12 @@ Using Maven, add the following to your `pom.xml` if you want to use the core (an
   <dependency>
     <groupId>org.matheclipse</groupId>
       <artifactId>matheclipse-core</artifactId>
-	  <version>3.1.0-SNAPSHOT</version>
+	  <version>3.1.1-SNAPSHOT</version>
     </dependency>
   <dependency>
     <groupId>org.matheclipse</groupId>
       <artifactId>matheclipse-gpl</artifactId>
-	  <version>3.1.0-SNAPSHOT</version>
+	  <version>3.1.1-SNAPSHOT</version>
     </dependency>
 </dependencies>
 
