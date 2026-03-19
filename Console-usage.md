@@ -7,7 +7,7 @@ Make sure that a Java 11 runtime environment (JRE 11) is installed. At a termina
 Download the latest Symja release from 
 * [github.com/axkr/symja_android_library/releases](https://github.com/axkr/symja_android_library/releases)
 
-Unzip the download in a separate folder and modify the `symja.bat` file to use your Java 8 installation path to run the Symja `Console`:
+Unzip the download in a separate folder and run the `bin\symja.bat` file to use your Java installation path to run the Symja `Console`:
 
 ```
 "%JAVA_HOME%\bin\java" -classpath "lib/*" org.matheclipse.io.eval.Console 
