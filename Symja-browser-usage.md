@@ -7,7 +7,7 @@ Make sure that a Java 11 runtime environment (JRE 11) is installed. At a termina
 Download the latest Symja release from 
 * [github.com/axkr/symja_android_library/releases](https://github.com/axkr/symja_android_library/releases)
 
-Unzip the download in a separate folder and run the `bin\symja.bat` file to use your Java installation path to run the Symja web browser app.
+Unzip the download in a separate folder and run the `bin\server.bat` file to use your Java installation path to run the Symja web browser app.
 
 ```
 "%JAVA_HOME%\bin\java" -Dfile.encoding=UTF-8 -classpath "lib/*" org.matheclipse.io.servlet.ServletServer
